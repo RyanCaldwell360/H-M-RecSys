@@ -1,0 +1,2104 @@
+{
+  "nativeSourceCommit": "4193167f3fd5f61f205f47d328de825b268c880b",
+  "nativeRelease": "v22",
+  "nativeTrackedFileCount": 7402,
+  "exportedFileCount": 301,
+  "excludedNativeFileCount": 7103,
+  "privateArchiveSHA256": "40cfcaffbb703e173cea8900444bced046049cead55d2101b7146ce12f4acaf4",
+  "privateAssets": "Generated catalog, learned assignments, experiment outputs, runtime photo allowlist, hosting identity and private photo packs are materialized locally and not public Git blobs. Full exact native source snapshot retained privately; full photo packs held separately.",
+  "sourceFiles": [
+    {
+      "path": ".gitignore",
+      "nativeSha256": "2e227a2507076394fe9c4b5e53a783deb31061863bcb1e5a46bc0aa5db3c4d29",
+      "exportSha256": "e99de24fc7a375cc09df90e9d19693bec8db506f42894e8b2b6657e369fbd717",
+      "status": "private asset ignore rules",
+      "bytes": 900
+    },
+    {
+      "path": "DISPLAY-NAME-AUDIT.md",
+      "nativeSha256": "45f08c880c543d29a2ee15e62534bfb6389cd3ba67ef0ad3fc1e66e72eda8bb8",
+      "exportSha256": "45f08c880c543d29a2ee15e62534bfb6389cd3ba67ef0ad3fc1e66e72eda8bb8",
+      "status": "exact",
+      "bytes": 2563
+    },
+    {
+      "path": "EMBEDDED-PHOTOS.md",
+      "nativeSha256": "5464da8ce82baf7e3bb7047bf0460f21dfe0f7a95011f925f763fa9c64b15c13",
+      "exportSha256": "5464da8ce82baf7e3bb7047bf0460f21dfe0f7a95011f925f763fa9c64b15c13",
+      "status": "exact",
+      "bytes": 3108
+    },
+    {
+      "path": "PHOTO-PACK-ROLLOUT.md",
+      "nativeSha256": "3ea4bc21a82f91c1aed4fdb135754822cc06bafa827d9d71335447e1b75cf984",
+      "exportSha256": "3ea4bc21a82f91c1aed4fdb135754822cc06bafa827d9d71335447e1b75cf984",
+      "status": "exact",
+      "bytes": 12600
+    },
+    {
+      "path": "PRODUCT-FAMILIES.md",
+      "nativeSha256": "ba2b31b8ec0374c9176c008bde8efdfb293eaf6077b6bf176e1954d3a090d85f",
+      "exportSha256": "ba2b31b8ec0374c9176c008bde8efdfb293eaf6077b6bf176e1954d3a090d85f",
+      "status": "exact",
+      "bytes": 2393
+    },
+    {
+      "path": "README.md",
+      "nativeSha256": "bf2e9cd659e2849e14b57ec6203142d5d05da2b88eba39e2afe0ec757c3fbd32",
+      "exportSha256": "bb4b44d3c02cbbefbfbe3276d01ede46a9e53249324ce6afa64fadb2a5708652",
+      "status": "checkpoint documentation",
+      "bytes": 6089
+    },
+    {
+      "path": "RECENCY-INTEGRATION.md",
+      "nativeSha256": "9f6f74ef1f6b237451b63d3c0ac8a6ee1baf3b719257ac620f6a77c0ef02ac45",
+      "exportSha256": "9f6f74ef1f6b237451b63d3c0ac8a6ee1baf3b719257ac620f6a77c0ef02ac45",
+      "status": "exact",
+      "bytes": 3659
+    },
+    {
+      "path": "SCALABLE-SHOP.md",
+      "nativeSha256": "6c32992c1f144b96e1b3ff3f4820aaa32f07ac7295bcba02cad4749e3f13e0c7",
+      "exportSha256": "6c32992c1f144b96e1b3ff3f4820aaa32f07ac7295bcba02cad4749e3f13e0c7",
+      "status": "exact",
+      "bytes": 7355
+    },
+    {
+      "path": "app/chatgpt-auth.ts",
+      "nativeSha256": "4265a2e7c2dcb3a6f4b7026f762bf5b6e4caec76cc13c0a45987ee9a9f2e42cc",
+      "exportSha256": "4265a2e7c2dcb3a6f4b7026f762bf5b6e4caec76cc13c0a45987ee9a9f2e42cc",
+      "status": "exact",
+      "bytes": 2550
+    },
+    {
+      "path": "app/components/department-mega-menu.css",
+      "nativeSha256": "77b7cc435fbab53ee71849973952ba9eef95de7dc0a483b9f95daa09c5e28197",
+      "exportSha256": "77b7cc435fbab53ee71849973952ba9eef95de7dc0a483b9f95daa09c5e28197",
+      "status": "exact",
+      "bytes": 3605
+    },
+    {
+      "path": "app/components/department-mega-menu.tsx",
+      "nativeSha256": "6b8f08d80fc589e362d194df57995bd730dc5ba42284e73ce70a7750e4a138a3",
+      "exportSha256": "6b8f08d80fc589e362d194df57995bd730dc5ba42284e73ce70a7750e4a138a3",
+      "status": "exact",
+      "bytes": 2407
+    },
+    {
+      "path": "app/components/department-menu-interaction.ts",
+      "nativeSha256": "b60b35982d197782cd498b2eb2a58225afb58d033c149fe15e546fa6f8312e34",
+      "exportSha256": "b60b35982d197782cd498b2eb2a58225afb58d033c149fe15e546fa6f8312e34",
+      "status": "exact",
+      "bytes": 3731
+    },
+    {
+      "path": "app/components/search-interaction.ts",
+      "nativeSha256": "524c4705b6d48bb8459a186a4133cb0dc7a26abae5a6db4705479350b3967423",
+      "exportSha256": "524c4705b6d48bb8459a186a4133cb0dc7a26abae5a6db4705479350b3967423",
+      "status": "exact",
+      "bytes": 1843
+    },
+    {
+      "path": "app/components/store-header.css",
+      "nativeSha256": "f58d1a1ee3e061db2d74c5dced6d04f97d1e55f705bc9ae5d1e7062d3a14f27c",
+      "exportSha256": "f58d1a1ee3e061db2d74c5dced6d04f97d1e55f705bc9ae5d1e7062d3a14f27c",
+      "status": "exact",
+      "bytes": 12017
+    },
+    {
+      "path": "app/components/store-header.tsx",
+      "nativeSha256": "8a02eed70c3ccb697d0f26aac6ae6d9db4ab2ada7e5ef53961a09924892c9e53",
+      "exportSha256": "8a02eed70c3ccb697d0f26aac6ae6d9db4ab2ada7e5ef53961a09924892c9e53",
+      "status": "exact",
+      "bytes": 19168
+    },
+    {
+      "path": "app/data/agentic.ts",
+      "nativeSha256": "e9434ba2626dc91a06e517841edb8f5d8b56515c3256ccccacb894658ceb058c",
+      "exportSha256": "e9434ba2626dc91a06e517841edb8f5d8b56515c3256ccccacb894658ceb058c",
+      "status": "exact",
+      "bytes": 2349
+    },
+    {
+      "path": "app/data/catalog.ts",
+      "nativeSha256": "a2ced483ff8086a1a3bf7a2073d8d38d8c6b899bcde280b1c80b9513c45949d7",
+      "exportSha256": "a2ced483ff8086a1a3bf7a2073d8d38d8c6b899bcde280b1c80b9513c45949d7",
+      "status": "exact",
+      "bytes": 11746
+    },
+    {
+      "path": "app/data/home-family.ts",
+      "nativeSha256": "cdd0fd2fb8c79a418798da2f0faded15dcf1d337daec31bdec38af47299cd706",
+      "exportSha256": "cdd0fd2fb8c79a418798da2f0faded15dcf1d337daec31bdec38af47299cd706",
+      "status": "exact",
+      "bytes": 2151
+    },
+    {
+      "path": "app/globals.css",
+      "nativeSha256": "8374e25b0cdae204b75237962e4cd8f7f2c25e85fd23c6aec2c2f8b408322c69",
+      "exportSha256": "8374e25b0cdae204b75237962e4cd8f7f2c25e85fd23c6aec2c2f8b408322c69",
+      "status": "exact",
+      "bytes": 36735
+    },
+    {
+      "path": "app/layout.tsx",
+      "nativeSha256": "1a47bc34f86a10bb6ec698883e807ce35bd62370fc0b7d03b34a0a2552356031",
+      "exportSha256": "1a47bc34f86a10bb6ec698883e807ce35bd62370fc0b7d03b34a0a2552356031",
+      "status": "exact",
+      "bytes": 1270
+    },
+    {
+      "path": "app/page.tsx",
+      "nativeSha256": "356a08c1366b2944eb318a0c39497c68f3473d9c4ee48bef88544b918f67967e",
+      "exportSha256": "356a08c1366b2944eb318a0c39497c68f3473d9c4ee48bef88544b918f67967e",
+      "status": "exact",
+      "bytes": 5913
+    },
+    {
+      "path": "app/product/[article]/page.tsx",
+      "nativeSha256": "910359636c65c942bd452abdd2588d165e5fa9924d9c9353d1d89f3591df0c59",
+      "exportSha256": "910359636c65c942bd452abdd2588d165e5fa9924d9c9353d1d89f3591df0c59",
+      "status": "exact",
+      "bytes": 110
+    },
+    {
+      "path": "app/product/pdp-model.ts",
+      "nativeSha256": "009def622286cccd2efd5175bed78f5b781f9fa83fac1ce03db52940a32e5170",
+      "exportSha256": "009def622286cccd2efd5175bed78f5b781f9fa83fac1ce03db52940a32e5170",
+      "status": "exact",
+      "bytes": 4964
+    },
+    {
+      "path": "app/product/product-detail.tsx",
+      "nativeSha256": "333cc0c554b070eed6a5e0e590a6b69b950266c4826f1c727dbdebd23ca01baa",
+      "exportSha256": "333cc0c554b070eed6a5e0e590a6b69b950266c4826f1c727dbdebd23ca01baa",
+      "status": "exact",
+      "bytes": 11915
+    },
+    {
+      "path": "app/product/product.css",
+      "nativeSha256": "fec02ce22f111e7f038be538be9b45a46d9cc15bed818c925cf3e65a2f44c937",
+      "exportSha256": "fec02ce22f111e7f038be538be9b45a46d9cc15bed818c925cf3e65a2f44c937",
+      "status": "exact",
+      "bytes": 6151
+    },
+    {
+      "path": "app/product/shelf-loader.ts",
+      "nativeSha256": "dfe5e354ea7ba2482e9bbeb009922339e2083828480355231817d79d1a89268c",
+      "exportSha256": "dfe5e354ea7ba2482e9bbeb009922339e2083828480355231817d79d1a89268c",
+      "status": "exact",
+      "bytes": 3117
+    },
+    {
+      "path": "app/product/shelf-model.ts",
+      "nativeSha256": "78615763099b57e7760f3685a1667fa94843aaf045d1e31f499e2e8ba624c2c8",
+      "exportSha256": "78615763099b57e7760f3685a1667fa94843aaf045d1e31f499e2e8ba624c2c8",
+      "status": "exact",
+      "bytes": 5543
+    },
+    {
+      "path": "app/product/similar-shelf.tsx",
+      "nativeSha256": "cb7ad214478315286145781814599b6d99c946fbd8205775a43c80d5bf75a008",
+      "exportSha256": "cb7ad214478315286145781814599b6d99c946fbd8205775a43c80d5bf75a008",
+      "status": "exact",
+      "bytes": 3826
+    },
+    {
+      "path": "app/product/style-shelf-loader.ts",
+      "nativeSha256": "eb2a983e25a8a1f2006c33b84d6106238703c25c913f448b719ffb8b89c95e1b",
+      "exportSha256": "eb2a983e25a8a1f2006c33b84d6106238703c25c913f448b719ffb8b89c95e1b",
+      "status": "exact",
+      "bytes": 2825
+    },
+    {
+      "path": "app/product/style-shelf-model.ts",
+      "nativeSha256": "7960b4f7c56de50333c03244e903899f8fe5b6aa1766663de846efb4c6f7bf21",
+      "exportSha256": "7960b4f7c56de50333c03244e903899f8fe5b6aa1766663de846efb4c6f7bf21",
+      "status": "exact",
+      "bytes": 9544
+    },
+    {
+      "path": "app/product/style-with-shelf.tsx",
+      "nativeSha256": "72c136dbdd03da7bfba6eb86eaceddeeaadcb2012a11bed34d85ed4944018099",
+      "exportSha256": "72c136dbdd03da7bfba6eb86eaceddeeaadcb2012a11bed34d85ed4944018099",
+      "status": "exact",
+      "bytes": 3870
+    },
+    {
+      "path": "app/shop/bitset-search.ts",
+      "nativeSha256": "a131fec8977afc352580c8aed0b05d802f5b6060850a274e9a0cdb236f7f8d55",
+      "exportSha256": "a131fec8977afc352580c8aed0b05d802f5b6060850a274e9a0cdb236f7f8d55",
+      "status": "exact",
+      "bytes": 17352
+    },
+    {
+      "path": "app/shop/card-visuals.ts",
+      "nativeSha256": "a24efb2ced06c0ba1a7b471130054ae008647f2b2b0117544c1369dfa9e6d5c6",
+      "exportSha256": "a24efb2ced06c0ba1a7b471130054ae008647f2b2b0117544c1369dfa9e6d5c6",
+      "status": "exact",
+      "bytes": 2497
+    },
+    {
+      "path": "app/shop/mega-menu.ts",
+      "nativeSha256": "b7534b5a318d998cdda829d3163ff2fab3e4c5f444f57d42da9bd99aa15de82b",
+      "exportSha256": "b7534b5a318d998cdda829d3163ff2fab3e4c5f444f57d42da9bd99aa15de82b",
+      "status": "exact",
+      "bytes": 6434
+    },
+    {
+      "path": "app/shop/model.ts",
+      "nativeSha256": "aad64cb00d56f08dd0f5dd707fb4153115ced25487401b5badb52b1824a2e0df",
+      "exportSha256": "aad64cb00d56f08dd0f5dd707fb4153115ced25487401b5badb52b1824a2e0df",
+      "status": "exact",
+      "bytes": 10866
+    },
+    {
+      "path": "app/shop/navigation-config.ts",
+      "nativeSha256": "2c33de91db2f83f626b69d2f28e17a6838f289844273bd050c42ca2f2616f7e9",
+      "exportSha256": "2c33de91db2f83f626b69d2f28e17a6838f289844273bd050c42ca2f2616f7e9",
+      "status": "exact",
+      "bytes": 4774
+    },
+    {
+      "path": "app/shop/navigation.ts",
+      "nativeSha256": "5c22f298fbbeb4702f9c52cd31848cccaa0dc3ad343aef61afc47b210723dd2d",
+      "exportSha256": "5c22f298fbbeb4702f9c52cd31848cccaa0dc3ad343aef61afc47b210723dd2d",
+      "status": "exact",
+      "bytes": 3682
+    },
+    {
+      "path": "app/shop/page.tsx",
+      "nativeSha256": "4d9ffb890cb7e6200dd459ba60d9e95cc7bb529ceadd17d864e457962d23b537",
+      "exportSha256": "4d9ffb890cb7e6200dd459ba60d9e95cc7bb529ceadd17d864e457962d23b537",
+      "status": "exact",
+      "bytes": 33056
+    },
+    {
+      "path": "app/shop/product-card.tsx",
+      "nativeSha256": "a62d47e82c2c3525983cfa03dda24893810167d81ee4d8e4830ec823ef834196",
+      "exportSha256": "a62d47e82c2c3525983cfa03dda24893810167d81ee4d8e4830ec823ef834196",
+      "status": "exact",
+      "bytes": 6367
+    },
+    {
+      "path": "app/shop/query-intent.ts",
+      "nativeSha256": "2dabb566da8514b68a343c4ef98f4f691bedc3899b6898576622e4330778910e",
+      "exportSha256": "2dabb566da8514b68a343c4ef98f4f691bedc3899b6898576622e4330778910e",
+      "status": "exact",
+      "bytes": 8820
+    },
+    {
+      "path": "app/shop/search-worker.ts",
+      "nativeSha256": "cf9e0ed4cfe7a2ae2019e32f80a1fe921e9539e3119cfc4ccb11df0070e58af1",
+      "exportSha256": "cf9e0ed4cfe7a2ae2019e32f80a1fe921e9539e3119cfc4ccb11df0070e58af1",
+      "status": "exact",
+      "bytes": 1002
+    },
+    {
+      "path": "app/shop/shard-key.ts",
+      "nativeSha256": "f4d499d50ca3aae0b02ceea9acdad4673cea1776adade22035cdeb85ddb2f986",
+      "exportSha256": "f4d499d50ca3aae0b02ceea9acdad4673cea1776adade22035cdeb85ddb2f986",
+      "status": "exact",
+      "bytes": 140
+    },
+    {
+      "path": "app/shop/shop.css",
+      "nativeSha256": "0abce46c7670b074839310150a777d736c40eeb5c52b0f3159edaa784239ae9f",
+      "exportSha256": "0abce46c7670b074839310150a777d736c40eeb5c52b0f3159edaa784239ae9f",
+      "status": "exact",
+      "bytes": 28308
+    },
+    {
+      "path": "app/shop/static-navigation.ts",
+      "nativeSha256": "424e5dab8ac95150652a733dc05cc58cd5a1fbaaf4a5dd0f118ccc1972b1ccad",
+      "exportSha256": "424e5dab8ac95150652a733dc05cc58cd5a1fbaaf4a5dd0f118ccc1972b1ccad",
+      "status": "exact",
+      "bytes": 6496
+    },
+    {
+      "path": "app/shop/title-labels.ts",
+      "nativeSha256": "d9bf2dfc37bf848813e4f61e2ed4badaca7ad65d4284c25466c695e4fc6c138a",
+      "exportSha256": "d9bf2dfc37bf848813e4f61e2ed4badaca7ad65d4284c25466c695e4fc6c138a",
+      "status": "exact",
+      "bytes": 3290
+    },
+    {
+      "path": "app/shop/title-overlay-data.ts",
+      "nativeSha256": "948c229fb3430055be89e2162f6264d5e2b369c23197709cd21af7726828faaf",
+      "exportSha256": "948c229fb3430055be89e2162f6264d5e2b369c23197709cd21af7726828faaf",
+      "status": "exact",
+      "bytes": 1165
+    },
+    {
+      "path": "app/shop/title-shards.ts",
+      "nativeSha256": "6e6912cc5463685931ee4966e80ff1940b99ad18a3a31a6ed676cf2ba35f97cc",
+      "exportSha256": "6e6912cc5463685931ee4966e80ff1940b99ad18a3a31a6ed676cf2ba35f97cc",
+      "status": "exact",
+      "bytes": 3406
+    },
+    {
+      "path": "app/shop/worker-client.ts",
+      "nativeSha256": "7001491d4504f85fb84018eec85c15ddcfafd817a80122a5e861910d433cf06e",
+      "exportSha256": "7001491d4504f85fb84018eec85c15ddcfafd817a80122a5e861910d433cf06e",
+      "status": "exact",
+      "bytes": 2494
+    },
+    {
+      "path": "app/storefront.css",
+      "nativeSha256": "dc53fd215b4a8769f01830b39d7120ae4765029c992429652fd89d724761dfeb",
+      "exportSha256": "dc53fd215b4a8769f01830b39d7120ae4765029c992429652fd89d724761dfeb",
+      "status": "exact",
+      "bytes": 6760
+    },
+    {
+      "path": "app/tag-lab/5000/page.tsx",
+      "nativeSha256": "a28d7e75b61d4e4a94c323287a46fc067f5e4aa56f10493a950b14b287f04d22",
+      "exportSha256": "a28d7e75b61d4e4a94c323287a46fc067f5e4aa56f10493a950b14b287f04d22",
+      "status": "exact",
+      "bytes": 9587
+    },
+    {
+      "path": "app/tag-lab/5000/tree/model.ts",
+      "nativeSha256": "d12b6cb026b1bef127e4228e9a2122da4df5fb23822478b9bf507abdd3fe2b1c",
+      "exportSha256": "d12b6cb026b1bef127e4228e9a2122da4df5fb23822478b9bf507abdd3fe2b1c",
+      "status": "exact",
+      "bytes": 2656
+    },
+    {
+      "path": "app/tag-lab/5000/tree/page.tsx",
+      "nativeSha256": "a6f5956a955d75c066fc26dc4603add5c06b0373d2c6679deb38f6c47a7f4784",
+      "exportSha256": "a6f5956a955d75c066fc26dc4603add5c06b0373d2c6679deb38f6c47a7f4784",
+      "status": "exact",
+      "bytes": 9195
+    },
+    {
+      "path": "app/tag-lab/compare/compare.css",
+      "nativeSha256": "1eb268bdb69a20107d6301cfec8d8284298af3e5f710f33a002050e8b5e2d387",
+      "exportSha256": "1eb268bdb69a20107d6301cfec8d8284298af3e5f710f33a002050e8b5e2d387",
+      "status": "exact",
+      "bytes": 4334
+    },
+    {
+      "path": "app/tag-lab/compare/model.ts",
+      "nativeSha256": "216bcb6e4871ae7e0555bee2d838abb6f4ab529f33db2886d90c32ff097ed8cd",
+      "exportSha256": "216bcb6e4871ae7e0555bee2d838abb6f4ab529f33db2886d90c32ff097ed8cd",
+      "status": "exact",
+      "bytes": 5180
+    },
+    {
+      "path": "app/tag-lab/compare/page.tsx",
+      "nativeSha256": "580b05ca9d184718fa7eccd25edfcbd1648223cdbd70a35eaeaa8e8da2dd9a4d",
+      "exportSha256": "580b05ca9d184718fa7eccd25edfcbd1648223cdbd70a35eaeaa8e8da2dd9a4d",
+      "status": "exact",
+      "bytes": 9234
+    },
+    {
+      "path": "app/tag-lab/page.tsx",
+      "nativeSha256": "7521cfc43c939dfe77f34334925bbfbbeeaac2fe4700961b4c9b2e72d94b6ec3",
+      "exportSha256": "7521cfc43c939dfe77f34334925bbfbbeeaac2fe4700961b4c9b2e72d94b6ec3",
+      "status": "exact",
+      "bytes": 7644
+    },
+    {
+      "path": "cloudflare-env.d.ts",
+      "nativeSha256": "8b0eca84aa3364cc7ccc43cc3af6beb88dd34ebd410de08690bf094ce39fbcb0",
+      "exportSha256": "8b0eca84aa3364cc7ccc43cc3af6beb88dd34ebd410de08690bf094ce39fbcb0",
+      "status": "exact",
+      "bytes": 99
+    },
+    {
+      "path": "db/index.ts",
+      "nativeSha256": "dc7610b00b918e0ffff1360a63626f16655ced3064b2eaf96095a4101fb14bcd",
+      "exportSha256": "dc7610b00b918e0ffff1360a63626f16655ced3064b2eaf96095a4101fb14bcd",
+      "status": "exact",
+      "bytes": 423
+    },
+    {
+      "path": "db/schema.ts",
+      "nativeSha256": "13ddacbf0be50e054d450a6c642b7fdc1aa943fd6b99084711e07e58b600390d",
+      "exportSha256": "13ddacbf0be50e054d450a6c642b7fdc1aa943fd6b99084711e07e58b600390d",
+      "status": "exact",
+      "bytes": 169
+    },
+    {
+      "path": "drizzle.config.ts",
+      "nativeSha256": "af081f7384aaeb0082cf422e29f139d137ca2f6a57c69b2c37b9fb1f8479867b",
+      "exportSha256": "af081f7384aaeb0082cf422e29f139d137ca2f6a57c69b2c37b9fb1f8479867b",
+      "status": "exact",
+      "bytes": 148
+    },
+    {
+      "path": "drizzle/meta/_journal.json",
+      "nativeSha256": "90cb374e093894d0efce6f1830d873a42aadd8ba49d2f024495e5cb2e1c8c303",
+      "exportSha256": "90cb374e093894d0efce6f1830d873a42aadd8ba49d2f024495e5cb2e1c8c303",
+      "status": "exact",
+      "bytes": 61
+    },
+    {
+      "path": "eslint.config.mjs",
+      "nativeSha256": "6090bd544865638d8c77a3443f037b3b289596a7ec1e1dccc3a13677e6d1ca83",
+      "exportSha256": "6090bd544865638d8c77a3443f037b3b289596a7ec1e1dccc3a13677e6d1ca83",
+      "status": "exact",
+      "bytes": 1009
+    },
+    {
+      "path": "examples/d1/app/api/notes/route.ts",
+      "nativeSha256": "a3d4a74fd53b7bf53e2df41f169d9d9d44a8b22aeb6d92f4e754956079af8909",
+      "exportSha256": "a3d4a74fd53b7bf53e2df41f169d9d9d44a8b22aeb6d92f4e754956079af8909",
+      "status": "exact",
+      "bytes": 1700
+    },
+    {
+      "path": "examples/d1/db/schema.ts",
+      "nativeSha256": "d89eabd95716ce404f5f7ca2a254220435be8ddce7c899d7ef461ff22ec80454",
+      "exportSha256": "d89eabd95716ce404f5f7ca2a254220435be8ddce7c899d7ef461ff22ec80454",
+      "status": "exact",
+      "bytes": 370
+    },
+    {
+      "path": "next-env.d.ts",
+      "nativeSha256": "a291a6b60536fec0a3b9d4ffd6d51179b463e9bc20281d7499d756813b4c07d5",
+      "exportSha256": "a291a6b60536fec0a3b9d4ffd6d51179b463e9bc20281d7499d756813b4c07d5",
+      "status": "exact",
+      "bytes": 189
+    },
+    {
+      "path": "next.config.ts",
+      "nativeSha256": "614bce25b089c3f19b1e17a6346c74b858034040154c6621e7d35303004767cc",
+      "exportSha256": "614bce25b089c3f19b1e17a6346c74b858034040154c6621e7d35303004767cc",
+      "status": "exact",
+      "bytes": 133
+    },
+    {
+      "path": "package-lock.json",
+      "nativeSha256": "70d486d844d4ad627ee3b61bbfc5c5c877f665a415a1a3258a9174ffaa3366d2",
+      "exportSha256": "70d486d844d4ad627ee3b61bbfc5c5c877f665a415a1a3258a9174ffaa3366d2",
+      "status": "exact",
+      "bytes": 349145
+    },
+    {
+      "path": "package.json",
+      "nativeSha256": "9212ade2eb43a9e098d3ba02619dd097199b56e25c1439142840c717aadec65b",
+      "exportSha256": "9212ade2eb43a9e098d3ba02619dd097199b56e25c1439142840c717aadec65b",
+      "status": "exact",
+      "bytes": 1439
+    },
+    {
+      "path": "postcss.config.mjs",
+      "nativeSha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "exportSha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "status": "exact",
+      "bytes": 94
+    },
+    {
+      "path": "public/favicon.svg",
+      "nativeSha256": "e6d2e59b7b5bbb0342e0fb496dfc262decbfe4426bbb7b047aec8d467d1dc6f7",
+      "exportSha256": "e6d2e59b7b5bbb0342e0fb496dfc262decbfe4426bbb7b047aec8d467d1dc6f7",
+      "status": "exact",
+      "bytes": 712
+    },
+    {
+      "path": "public/file.svg",
+      "nativeSha256": "1e0ae4d1a1ddfa36752988647b731e4abf150c414d069ec83c96fb0aaeff0307",
+      "exportSha256": "1e0ae4d1a1ddfa36752988647b731e4abf150c414d069ec83c96fb0aaeff0307",
+      "status": "exact",
+      "bytes": 392
+    },
+    {
+      "path": "public/globe.svg",
+      "nativeSha256": "d051a8c47936990a9085693d307bb7cea1bc1b6d7ed956bcbaacf674f4ec96b9",
+      "exportSha256": "d051a8c47936990a9085693d307bb7cea1bc1b6d7ed956bcbaacf674f4ec96b9",
+      "status": "exact",
+      "bytes": 1036
+    },
+    {
+      "path": "public/og.png",
+      "nativeSha256": "52ebbd484706eaf576c5bfe681b7a2d45a215aa2944e7a716853212ae88c3617",
+      "exportSha256": "52ebbd484706eaf576c5bfe681b7a2d45a215aa2944e7a716853212ae88c3617",
+      "status": "exact",
+      "bytes": 2569544
+    },
+    {
+      "path": "public/products/0448509014.jpg",
+      "nativeSha256": "08107e5570199e94c0be622f643b9b79f19e3f1d734ddc6b086221604feea80d",
+      "exportSha256": "08107e5570199e94c0be622f643b9b79f19e3f1d734ddc6b086221604feea80d",
+      "status": "exact",
+      "bytes": 427152
+    },
+    {
+      "path": "public/products/0673677002.jpg",
+      "nativeSha256": "bc1d49f8843ec25493955443f8fc1461d98bfe79c5195f32c705a4710b8d9fde",
+      "exportSha256": "bc1d49f8843ec25493955443f8fc1461d98bfe79c5195f32c705a4710b8d9fde",
+      "status": "exact",
+      "bytes": 269521
+    },
+    {
+      "path": "public/products/0714790020.jpg",
+      "nativeSha256": "6df6d7317d00b35123844f701261e36c6c603c5064c63318653f02d43d2fe78c",
+      "exportSha256": "6df6d7317d00b35123844f701261e36c6c603c5064c63318653f02d43d2fe78c",
+      "status": "exact",
+      "bytes": 422001
+    },
+    {
+      "path": "public/products/0751471001.jpg",
+      "nativeSha256": "0eeee32ffbebf5d91f188e3d89a2af0f48c88d60090937518601a0b5cffe39cb",
+      "exportSha256": "0eeee32ffbebf5d91f188e3d89a2af0f48c88d60090937518601a0b5cffe39cb",
+      "status": "exact",
+      "bytes": 124087
+    },
+    {
+      "path": "public/products/0762846027.jpg",
+      "nativeSha256": "9654107355120c9a43b58c795a93bf45ab04350742bd12c8fab30606f8fc6845",
+      "exportSha256": "9654107355120c9a43b58c795a93bf45ab04350742bd12c8fab30606f8fc6845",
+      "status": "exact",
+      "bytes": 113042
+    },
+    {
+      "path": "public/products/0850917001.jpg",
+      "nativeSha256": "f08d59c435996b33880d836149e1a3f30d6846a78825290604375714093b334f",
+      "exportSha256": "f08d59c435996b33880d836149e1a3f30d6846a78825290604375714093b334f",
+      "status": "exact",
+      "bytes": 82300
+    },
+    {
+      "path": "public/products/0865799006.jpg",
+      "nativeSha256": "a687cadab7d9cad1f98deec14fced926e83e01cb0eeb6a8037f9a1ba9669c7ab",
+      "exportSha256": "a687cadab7d9cad1f98deec14fced926e83e01cb0eeb6a8037f9a1ba9669c7ab",
+      "status": "exact",
+      "bytes": 314353
+    },
+    {
+      "path": "public/products/0866731001.jpg",
+      "nativeSha256": "03020266d475289fae08a8027ffb49c5442d92f1bdc3f2b650dcc714483e1db0",
+      "exportSha256": "03020266d475289fae08a8027ffb49c5442d92f1bdc3f2b650dcc714483e1db0",
+      "status": "exact",
+      "bytes": 164367
+    },
+    {
+      "path": "public/products/0889550002.jpg",
+      "nativeSha256": "4d02184c1d5d11f25c495d28341274e19c4a79fd07664f7f479e8b5293adb74e",
+      "exportSha256": "4d02184c1d5d11f25c495d28341274e19c4a79fd07664f7f479e8b5293adb74e",
+      "status": "exact",
+      "bytes": 176666
+    },
+    {
+      "path": "public/products/0896169005.jpg",
+      "nativeSha256": "cb2ed64633646daaeff0b1a7e359c042fb8c0eeed3e0b97730ef740d1cd89c20",
+      "exportSha256": "cb2ed64633646daaeff0b1a7e359c042fb8c0eeed3e0b97730ef740d1cd89c20",
+      "status": "exact",
+      "bytes": 322498
+    },
+    {
+      "path": "public/products/0909370001.jpg",
+      "nativeSha256": "1a4054740d97047ee0a1a95bfe45be0fe43e44e0b15e7e6f8fbdc182318d6417",
+      "exportSha256": "1a4054740d97047ee0a1a95bfe45be0fe43e44e0b15e7e6f8fbdc182318d6417",
+      "status": "exact",
+      "bytes": 172731
+    },
+    {
+      "path": "public/products/0915529003.jpg",
+      "nativeSha256": "2bfd3fd940a617c275903bdcb0ec1e4a35ab0562e4fcc32d7bf60ab59e120ee0",
+      "exportSha256": "2bfd3fd940a617c275903bdcb0ec1e4a35ab0562e4fcc32d7bf60ab59e120ee0",
+      "status": "exact",
+      "bytes": 195686
+    },
+    {
+      "path": "public/products/0915529005.jpg",
+      "nativeSha256": "89168d8133047d03b241049edc1091d99bb813f59a7ba66e1c4298ea5d6304ac",
+      "exportSha256": "89168d8133047d03b241049edc1091d99bb813f59a7ba66e1c4298ea5d6304ac",
+      "status": "exact",
+      "bytes": 221067
+    },
+    {
+      "path": "public/products/0918292001.jpg",
+      "nativeSha256": "ca1da61b976b47e73fe1635750738ef0c86903b9177e3f644161e9d45a1ccac0",
+      "exportSha256": "ca1da61b976b47e73fe1635750738ef0c86903b9177e3f644161e9d45a1ccac0",
+      "status": "exact",
+      "bytes": 331857
+    },
+    {
+      "path": "public/products/0918522001.jpg",
+      "nativeSha256": "5296c2640039767161297c56831389a596905a1298da2f21db00018eeb0043dd",
+      "exportSha256": "5296c2640039767161297c56831389a596905a1298da2f21db00018eeb0043dd",
+      "status": "exact",
+      "bytes": 221850
+    },
+    {
+      "path": "public/products/0919273002.jpg",
+      "nativeSha256": "c516da3ffaaaa68412a40426a5209c9ccdf51752e1bd0754b5fbe0406e8052c1",
+      "exportSha256": "c516da3ffaaaa68412a40426a5209c9ccdf51752e1bd0754b5fbe0406e8052c1",
+      "status": "exact",
+      "bytes": 329406
+    },
+    {
+      "path": "public/products/0923758001.jpg",
+      "nativeSha256": "d5407878b649c8f0a0c255395b2930f0a9d7477a6037dbee9a39506d6f343956",
+      "exportSha256": "d5407878b649c8f0a0c255395b2930f0a9d7477a6037dbee9a39506d6f343956",
+      "status": "exact",
+      "bytes": 111869
+    },
+    {
+      "path": "public/products/0924243001.jpg",
+      "nativeSha256": "814fb6bfec50653b9f7e14d9a85aff9fb241c4fc58477a7e5bc9391de8459f0a",
+      "exportSha256": "814fb6bfec50653b9f7e14d9a85aff9fb241c4fc58477a7e5bc9391de8459f0a",
+      "status": "exact",
+      "bytes": 331589
+    },
+    {
+      "path": "public/products/0924243002.jpg",
+      "nativeSha256": "bb2db95e4416c43c1c7479c774ee22299d648f1eee880c3b56707fb5a180621b",
+      "exportSha256": "bb2db95e4416c43c1c7479c774ee22299d648f1eee880c3b56707fb5a180621b",
+      "status": "exact",
+      "bytes": 259909
+    },
+    {
+      "path": "public/products/0935541001.jpg",
+      "nativeSha256": "605afae972e252ee0831f36854ed8d5be0ea670abb3dcac4f951e5b345b709eb",
+      "exportSha256": "605afae972e252ee0831f36854ed8d5be0ea670abb3dcac4f951e5b345b709eb",
+      "status": "exact",
+      "bytes": 178269
+    },
+    {
+      "path": "public/window.svg",
+      "nativeSha256": "decf1cf7bb22b5c99c4857cfcd5718ce5465c4454166317589c83fc73df74b66",
+      "exportSha256": "decf1cf7bb22b5c99c4857cfcd5718ce5465c4454166317589c83fc73df74b66",
+      "status": "exact",
+      "bytes": 386
+    },
+    {
+      "path": "research/m4-production-validation/evaluate-production.mjs",
+      "nativeSha256": "6dac9e97a43c1a84d663e3456800f9ae801c0f669c24d9c3874534f5958d57f6",
+      "exportSha256": "6dac9e97a43c1a84d663e3456800f9ae801c0f669c24d9c3874534f5958d57f6",
+      "status": "exact",
+      "bytes": 3796
+    },
+    {
+      "path": "research/m4-production-validation/label-fresh.py",
+      "nativeSha256": "7a74e611b3c186a0d472561dbb6528b8336a01ec997fa4168dddf1cb5d17d8b1",
+      "exportSha256": "7a74e611b3c186a0d472561dbb6528b8336a01ec997fa4168dddf1cb5d17d8b1",
+      "status": "exact",
+      "bytes": 2180
+    },
+    {
+      "path": "research/m4-ux-performance/measure.mjs",
+      "nativeSha256": "a0130a29c39a0793bcedf75963c02b64f7ae761ff60e7ad79acb207e02e444fd",
+      "exportSha256": "a0130a29c39a0793bcedf75963c02b64f7ae761ff60e7ad79acb207e02e444fd",
+      "status": "exact",
+      "bytes": 3336
+    },
+    {
+      "path": "research/roadmap-baseline/README.md",
+      "nativeSha256": "ac4fbe1ab324fdecdfc5b1da9d61c5a822c459d71071ac9367080bcf61e3e627",
+      "exportSha256": "ac4fbe1ab324fdecdfc5b1da9d61c5a822c459d71071ac9367080bcf61e3e627",
+      "status": "exact",
+      "bytes": 8686
+    },
+    {
+      "path": "research/roadmap-baseline/cold-payload-diagnostic.mjs",
+      "nativeSha256": "484e23bb777cdda5330d7b6e83fb2810b6acd63aecc76e962392f8231c605e6d",
+      "exportSha256": "484e23bb777cdda5330d7b6e83fb2810b6acd63aecc76e962392f8231c605e6d",
+      "status": "exact",
+      "bytes": 1567
+    },
+    {
+      "path": "research/roadmap-baseline/freeze_tasks.py",
+      "nativeSha256": "af6628025ac7060d6da79fc034e05edd33be0483d00ce5e28c68ca1d748dcbe4",
+      "exportSha256": "af6628025ac7060d6da79fc034e05edd33be0483d00ce5e28c68ca1d748dcbe4",
+      "status": "exact",
+      "bytes": 8603
+    },
+    {
+      "path": "research/roadmap-baseline/label_source.py",
+      "nativeSha256": "697f309607f1e8e666042affb5ee09cab483462462b77657bb68c88726550d2f",
+      "exportSha256": "697f309607f1e8e666042affb5ee09cab483462462b77657bb68c88726550d2f",
+      "status": "exact",
+      "bytes": 3237
+    },
+    {
+      "path": "research/roadmap-baseline/run_benchmark.mjs",
+      "nativeSha256": "e55a79c7dc7fa9e9039fcd799a6dc87c6c570681670b544b7460d94f76f19bc7",
+      "exportSha256": "e55a79c7dc7fa9e9039fcd799a6dc87c6c570681670b544b7460d94f76f19bc7",
+      "status": "exact",
+      "bytes": 11628
+    },
+    {
+      "path": "research/roadmap-home-family/HOME-FAMILY-FIX.md",
+      "nativeSha256": "fa98f1f16160798c70e1884a0712a69e677b578b23f2b3db3ca6aa98cfcb036f",
+      "exportSha256": "fa98f1f16160798c70e1884a0712a69e677b578b23f2b3db3ca6aa98cfcb036f",
+      "status": "exact",
+      "bytes": 3160
+    },
+    {
+      "path": "research/roadmap-m2/M2-NAVIGATION-DESIGN.md",
+      "nativeSha256": "c8087ba7bd0a7c9fa75a3812e1aa9c007ef705781c45f3100191a9f7195f5e0d",
+      "exportSha256": "c8087ba7bd0a7c9fa75a3812e1aa9c007ef705781c45f3100191a9f7195f5e0d",
+      "status": "exact",
+      "bytes": 14914
+    },
+    {
+      "path": "research/roadmap-m3/M3-PRODUCT-DETAIL-DESIGN.md",
+      "nativeSha256": "c2bdf31760a444f10b55fc8a08d31753c1154b7f404e3d80ef4c6832e0e3a02e",
+      "exportSha256": "c2bdf31760a444f10b55fc8a08d31753c1154b7f404e3d80ef4c6832e0e3a02e",
+      "status": "exact",
+      "bytes": 8560
+    },
+    {
+      "path": "research/roadmap-m5-index/README.md",
+      "nativeSha256": "f6c6d62cda8e6cc28549fbac687d14fcd9e6aa618e0f3a5c9c3b524c689cd6a5",
+      "exportSha256": "f6c6d62cda8e6cc28549fbac687d14fcd9e6aa618e0f3a5c9c3b524c689cd6a5",
+      "status": "exact",
+      "bytes": 7355
+    },
+    {
+      "path": "research/roadmap-m5-index/index_pilot.py",
+      "nativeSha256": "760862ea4ed1d712cfebde20cded5b394dfb316effe078c046835bb1041a6762",
+      "exportSha256": "760862ea4ed1d712cfebde20cded5b394dfb316effe078c046835bb1041a6762",
+      "status": "exact",
+      "bytes": 12762
+    },
+    {
+      "path": "research/roadmap-m5-index/lazy-shelf.mjs",
+      "nativeSha256": "60c7c1a708e49ec408f439db5019fe311e52da962dc14376b09296a12e4bf855",
+      "exportSha256": "60c7c1a708e49ec408f439db5019fe311e52da962dc14376b09296a12e4bf855",
+      "status": "exact",
+      "bytes": 2050
+    },
+    {
+      "path": "research/roadmap-m5-index/lazy-shelf.test.mjs",
+      "nativeSha256": "49eb2d3922c7ede89e639a78d6a771c0bcb61e1470538864474bd3875f404a9a",
+      "exportSha256": "49eb2d3922c7ede89e639a78d6a771c0bcb61e1470538864474bd3875f404a9a",
+      "status": "exact",
+      "bytes": 2199
+    },
+    {
+      "path": "research/roadmap-m5-index/ranker_adapter.py",
+      "nativeSha256": "71fe562493d951a16108a255a4b91f0edbfe35b40d0d85460e71d95a4c19a785",
+      "exportSha256": "71fe562493d951a16108a255a4b91f0edbfe35b40d0d85460e71d95a4c19a785",
+      "status": "exact",
+      "bytes": 714
+    },
+    {
+      "path": "research/roadmap-m5-index/ranker_adapter_test.py",
+      "nativeSha256": "f30f02f2373451984404c1618dfb5f1cb1908a62ab60ca5f64033a39cd9763aa",
+      "exportSha256": "f30f02f2373451984404c1618dfb5f1cb1908a62ab60ca5f64033a39cd9763aa",
+      "status": "exact",
+      "bytes": 814
+    },
+    {
+      "path": "research/roadmap-m5-m6-shelf-ux/INTEGRATE.md",
+      "nativeSha256": "54c2711a7936d0c4a5c89c38514f951d1e5257e10599cb5bee275c68d9d7d4ae",
+      "exportSha256": "54c2711a7936d0c4a5c89c38514f951d1e5257e10599cb5bee275c68d9d7d4ae",
+      "status": "exact",
+      "bytes": 4064
+    },
+    {
+      "path": "research/roadmap-m5-m6-shelf-ux/M5-PDP-SHELF-ACCEPTANCE.md",
+      "nativeSha256": "5e0531032b6c4d95b1593bc34111286503670a10e990b7d74dc8b6d331f2453c",
+      "exportSha256": "5e0531032b6c4d95b1593bc34111286503670a10e990b7d74dc8b6d331f2453c",
+      "status": "exact",
+      "bytes": 6405
+    },
+    {
+      "path": "research/roadmap-m6-index/README.md",
+      "nativeSha256": "cec25378672d8e6a98deee8788a8e8b6dbc071edc7acb9f94fc1c73fc86c8f13",
+      "exportSha256": "cec25378672d8e6a98deee8788a8e8b6dbc071edc7acb9f94fc1c73fc86c8f13",
+      "status": "exact",
+      "bytes": 6217
+    },
+    {
+      "path": "research/roadmap-m6-index/index_pilot.py",
+      "nativeSha256": "0ab7679729b8618e70950a6d3741e8577db2f1f3caab1508d2d094756675a55e",
+      "exportSha256": "0ab7679729b8618e70950a6d3741e8577db2f1f3caab1508d2d094756675a55e",
+      "status": "exact",
+      "bytes": 11086
+    },
+    {
+      "path": "research/roadmap-m6-index/lazy-style.mjs",
+      "nativeSha256": "5b4a5a074b28106a2f9cbe5198e4eaebc5c3444a4f8c775625d2725d26055bdf",
+      "exportSha256": "5b4a5a074b28106a2f9cbe5198e4eaebc5c3444a4f8c775625d2725d26055bdf",
+      "status": "exact",
+      "bytes": 2166
+    },
+    {
+      "path": "research/roadmap-m6-index/lazy-style.test.mjs",
+      "nativeSha256": "031cf8c60d7390aa0cb31d2193a16a73c0f193546ae8fae361e6bce161596801",
+      "exportSha256": "031cf8c60d7390aa0cb31d2193a16a73c0f193546ae8fae361e6bce161596801",
+      "status": "exact",
+      "bytes": 1830
+    },
+    {
+      "path": "research/roadmap-mega-menu/pilot.mjs",
+      "nativeSha256": "03ddf5e877f270a590f60d169d2a576d4c6903e87b406f4f20aa1b4864ecf0ce",
+      "exportSha256": "03ddf5e877f270a590f60d169d2a576d4c6903e87b406f4f20aa1b4864ecf0ce",
+      "status": "exact",
+      "bytes": 12883
+    },
+    {
+      "path": "research/roadmap-search-pilot/README.md",
+      "nativeSha256": "23a66094ae349685de44c8e7fc8266d367cba3bf370ccb928350fa3167eae923",
+      "exportSha256": "23a66094ae349685de44c8e7fc8266d367cba3bf370ccb928350fa3167eae923",
+      "status": "exact",
+      "bytes": 9902
+    },
+    {
+      "path": "research/roadmap-search-pilot/candidate.mjs",
+      "nativeSha256": "15b07a7913729ef17664ffaf19ed5ed28c105d970368daf430a1066526d73449",
+      "exportSha256": "15b07a7913729ef17664ffaf19ed5ed28c105d970368daf430a1066526d73449",
+      "status": "exact",
+      "bytes": 7626
+    },
+    {
+      "path": "research/roadmap-search-pilot/check_suggestions.mjs",
+      "nativeSha256": "368a4583a8e73860cf7ff65d41482ea0a2c281675285dd393e15d14f261764f2",
+      "exportSha256": "368a4583a8e73860cf7ff65d41482ea0a2c281675285dd393e15d14f261764f2",
+      "status": "exact",
+      "bytes": 1612
+    },
+    {
+      "path": "research/roadmap-search-pilot/evaluate.mjs",
+      "nativeSha256": "530db49f923125a70c98f83227d090153c219a9b6fad6e68b23c314253e01e32",
+      "exportSha256": "530db49f923125a70c98f83227d090153c219a9b6fad6e68b23c314253e01e32",
+      "status": "exact",
+      "bytes": 4382
+    },
+    {
+      "path": "research/roadmap-search-pilot/freeze_holdout.py",
+      "nativeSha256": "742131a815cf02eb062e56b29dbf2b11288ccf8834a88d2b7c07919a0645c427",
+      "exportSha256": "742131a815cf02eb062e56b29dbf2b11288ccf8834a88d2b7c07919a0645c427",
+      "status": "exact",
+      "bytes": 3926
+    },
+    {
+      "path": "research/roadmap-search-pilot/label_holdout.py",
+      "nativeSha256": "bc7f9abff723edfa84acfcc5e5b40c38ec1d93cc359d26e15d16b400ba8d92fd",
+      "exportSha256": "bc7f9abff723edfa84acfcc5e5b40c38ec1d93cc359d26e15d16b400ba8d92fd",
+      "status": "exact",
+      "bytes": 1675
+    },
+    {
+      "path": "research/roadmap-search-pilot/suggestions.mjs",
+      "nativeSha256": "3ecb3dc1dd273d7cd53b0321245a6ef270019385fc7c78f28203560300d419c6",
+      "exportSha256": "3ecb3dc1dd273d7cd53b0321245a6ef270019385fc7c78f28203560300d419c6",
+      "status": "exact",
+      "bytes": 3260
+    },
+    {
+      "path": "research/roadmap-shelf-precompute-v5/INTEGRATE.md",
+      "nativeSha256": "3cfc743c173a7bd571ac4eaef704cd482b9b5e46c727031551227716e0dee143",
+      "exportSha256": "3cfc743c173a7bd571ac4eaef704cd482b9b5e46c727031551227716e0dee143",
+      "status": "exact",
+      "bytes": 2585
+    },
+    {
+      "path": "research/roadmap-shelf-precompute-v5/README.md",
+      "nativeSha256": "23a95025e4368234ce9a15a08c2efdbbc6de6d7b60cd8232a369ff1d6d44fda5",
+      "exportSha256": "23a95025e4368234ce9a15a08c2efdbbc6de6d7b60cd8232a369ff1d6d44fda5",
+      "status": "exact",
+      "bytes": 3218
+    },
+    {
+      "path": "research/roadmap-shelf-precompute-v5/adapters.py",
+      "nativeSha256": "203e7e0ee64cca57af39619b87bcba9b918eabc0f9e6b5c3da4425b93be9d206",
+      "exportSha256": "203e7e0ee64cca57af39619b87bcba9b918eabc0f9e6b5c3da4425b93be9d206",
+      "status": "exact",
+      "bytes": 8954
+    },
+    {
+      "path": "research/roadmap-shelf-precompute-v5/check_frozen.py",
+      "nativeSha256": "c70e2c1b349080186b209670a9fdf6773d2a95defed44e2b8039bd436c3a6ad8",
+      "exportSha256": "c70e2c1b349080186b209670a9fdf6773d2a95defed44e2b8039bd436c3a6ad8",
+      "status": "exact",
+      "bytes": 1596
+    },
+    {
+      "path": "research/roadmap-shelf-precompute-v5/precompute.py",
+      "nativeSha256": "730de0a25f74069ed42b721785e911b5433c77c67e510ed0a69a916b3e1cee39",
+      "exportSha256": "730de0a25f74069ed42b721785e911b5433c77c67e510ed0a69a916b3e1cee39",
+      "status": "exact",
+      "bytes": 13571
+    },
+    {
+      "path": "research/roadmap-shelf-precompute-v5/progress.py",
+      "nativeSha256": "14159c372769ae44f295db01005eb396f82fc5fd39c05605d53e8b5f30ba9273",
+      "exportSha256": "14159c372769ae44f295db01005eb396f82fc5fd39c05605d53e8b5f30ba9273",
+      "status": "exact",
+      "bytes": 2453
+    },
+    {
+      "path": "research/roadmap-shelf-precompute-v5/release_copy.py",
+      "nativeSha256": "5243681210bac06a120d313d309966915e11aafd2b75586a1828e62f2b0cd7c8",
+      "exportSha256": "5243681210bac06a120d313d309966915e11aafd2b75586a1828e62f2b0cd7c8",
+      "status": "exact",
+      "bytes": 5430
+    },
+    {
+      "path": "research/roadmap-shelf-precompute-v5/test_precompute.py",
+      "nativeSha256": "691cb6999051a6cb10f7fc23d4920062d00d5b94f749d0e8f50d5329315dbe8b",
+      "exportSha256": "691cb6999051a6cb10f7fc23d4920062d00d5b94f749d0e8f50d5329315dbe8b",
+      "status": "exact",
+      "bytes": 2055
+    },
+    {
+      "path": "research/roadmap-shelf-precompute-v5/validate_m6_v5.py",
+      "nativeSha256": "2319383971f87e959af4a0f63d0f06ced1252f407048848fe9b78e596a4166c1",
+      "exportSha256": "2319383971f87e959af4a0f63d0f06ced1252f407048848fe9b78e596a4166c1",
+      "status": "exact",
+      "bytes": 9386
+    },
+    {
+      "path": "research/roadmap-shelf-precompute/README.md",
+      "nativeSha256": "f927f62c1edc5de572c36a3ed7a0c59d02568312f86e2d0746553b0e108c9e78",
+      "exportSha256": "f927f62c1edc5de572c36a3ed7a0c59d02568312f86e2d0746553b0e108c9e78",
+      "status": "exact",
+      "bytes": 5849
+    },
+    {
+      "path": "research/roadmap-shelf-precompute/adapters.py",
+      "nativeSha256": "81fc47e9e7c56fd6a1230949fc9db506a00977e15f054b1ffc41735d0bd57670",
+      "exportSha256": "81fc47e9e7c56fd6a1230949fc9db506a00977e15f054b1ffc41735d0bd57670",
+      "status": "exact",
+      "bytes": 8845
+    },
+    {
+      "path": "research/roadmap-shelf-precompute/independent-validation/post-release-research.md",
+      "nativeSha256": "0f9cb499b9760629145cf61d19f4f9485ea687d69a47cda755f1383d90107ccf",
+      "exportSha256": "0f9cb499b9760629145cf61d19f4f9485ea687d69a47cda755f1383d90107ccf",
+      "status": "exact",
+      "bytes": 5340
+    },
+    {
+      "path": "research/roadmap-shelf-precompute/independent-validation/validate_m5.py",
+      "nativeSha256": "c2a97d4bc81247d01d5bf313a373e2dbf47b0f929fa9aba9d48c8cb637d766bf",
+      "exportSha256": "c2a97d4bc81247d01d5bf313a373e2dbf47b0f929fa9aba9d48c8cb637d766bf",
+      "status": "exact",
+      "bytes": 9100
+    },
+    {
+      "path": "research/roadmap-shelf-precompute/independent-validation/validate_m6.py",
+      "nativeSha256": "0afabc4e8e25a9a1455b500d0779a93a54018801a7215180dae088a528745a85",
+      "exportSha256": "0afabc4e8e25a9a1455b500d0779a93a54018801a7215180dae088a528745a85",
+      "status": "exact",
+      "bytes": 9340
+    },
+    {
+      "path": "research/roadmap-shelf-precompute/independent-validation/validate_m6_v5.py",
+      "nativeSha256": "99d8747dcfe6a9f241cd6a147b2e59ef852f88c40797901ef2dbb2b4261f1988",
+      "exportSha256": "99d8747dcfe6a9f241cd6a147b2e59ef852f88c40797901ef2dbb2b4261f1988",
+      "status": "exact",
+      "bytes": 9386
+    },
+    {
+      "path": "research/roadmap-shelf-precompute/precompute.py",
+      "nativeSha256": "3e6ffcabf5cfdcebeeafa72721000ab598736ccfd9cc29c9a4134a3c0d30f7fa",
+      "exportSha256": "3e6ffcabf5cfdcebeeafa72721000ab598736ccfd9cc29c9a4134a3c0d30f7fa",
+      "status": "exact",
+      "bytes": 13606
+    },
+    {
+      "path": "research/roadmap-shelf-precompute/progress.py",
+      "nativeSha256": "14159c372769ae44f295db01005eb396f82fc5fd39c05605d53e8b5f30ba9273",
+      "exportSha256": "14159c372769ae44f295db01005eb396f82fc5fd39c05605d53e8b5f30ba9273",
+      "status": "exact",
+      "bytes": 2453
+    },
+    {
+      "path": "research/roadmap-shelf-precompute/release_copy.py",
+      "nativeSha256": "7970932879d22368bd2a3226472000beb0c818d618636f1b9587ecea5ac2c55e",
+      "exportSha256": "7970932879d22368bd2a3226472000beb0c818d618636f1b9587ecea5ac2c55e",
+      "status": "exact",
+      "bytes": 5430
+    },
+    {
+      "path": "research/roadmap-shelf-precompute/test_precompute.py",
+      "nativeSha256": "691cb6999051a6cb10f7fc23d4920062d00d5b94f749d0e8f50d5329315dbe8b",
+      "exportSha256": "691cb6999051a6cb10f7fc23d4920062d00d5b94f749d0e8f50d5329315dbe8b",
+      "status": "exact",
+      "bytes": 2055
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v2/README.md",
+      "nativeSha256": "ccffbdce3a5a3e1f7756fecb8edfa7b664231fae6eb7e9176330f3bab3974b29",
+      "exportSha256": "ccffbdce3a5a3e1f7756fecb8edfa7b664231fae6eb7e9176330f3bab3974b29",
+      "status": "exact",
+      "bytes": 3580
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v2/blind_review.py",
+      "nativeSha256": "bed2a9cee0980824d2afb550afeafa5fcfc80d08dce1e9aac44260bd8d40ab2f",
+      "exportSha256": "bed2a9cee0980824d2afb550afeafa5fcfc80d08dce1e9aac44260bd8d40ab2f",
+      "status": "exact",
+      "bytes": 2380
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v2/freeze_holdout.py",
+      "nativeSha256": "0847f912f0e2ad280dd84273c2342ed84db71891b3ec714d83b06035639b2f52",
+      "exportSha256": "0847f912f0e2ad280dd84273c2342ed84db71891b3ec714d83b06035639b2f52",
+      "status": "exact",
+      "bytes": 2216
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v2/v2.py",
+      "nativeSha256": "e71b97191c927d682cc4a16d9a0aab8c3f15ce6531f94d15636f4411e4f4822b",
+      "exportSha256": "e71b97191c927d682cc4a16d9a0aab8c3f15ce6531f94d15636f4411e4f4822b",
+      "status": "exact",
+      "bytes": 10812
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v3/README.md",
+      "nativeSha256": "1608f300611b4abdcc90caaa5bca62573be6849455649f32a41cffa957f939bc",
+      "exportSha256": "1608f300611b4abdcc90caaa5bca62573be6849455649f32a41cffa957f939bc",
+      "status": "exact",
+      "bytes": 3875
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v3/blind_review.py",
+      "nativeSha256": "e0fe620d8aaf8f73181473c3d6a569ba19952b86945cec901a4c5f33f010dfc7",
+      "exportSha256": "e0fe620d8aaf8f73181473c3d6a569ba19952b86945cec901a4c5f33f010dfc7",
+      "status": "exact",
+      "bytes": 2380
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v3/freeze_holdout.py",
+      "nativeSha256": "f0d832a5177d5fe0adb9fc1f51ff58b9e5f70cba3e79125a562d4d2177be8da1",
+      "exportSha256": "f0d832a5177d5fe0adb9fc1f51ff58b9e5f70cba3e79125a562d4d2177be8da1",
+      "status": "exact",
+      "bytes": 2331
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v3/v3.py",
+      "nativeSha256": "e2d22fb4fa665557db231670e7257ec8bf3b0a77678aead422e6bf75241563e3",
+      "exportSha256": "e2d22fb4fa665557db231670e7257ec8bf3b0a77678aead422e6bf75241563e3",
+      "status": "exact",
+      "bytes": 7864
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v4/README.md",
+      "nativeSha256": "b8632e090227af5ed87c9e717c5ebca1e5bebbb42574001b97714e94e530c897",
+      "exportSha256": "b8632e090227af5ed87c9e717c5ebca1e5bebbb42574001b97714e94e530c897",
+      "status": "exact",
+      "bytes": 4135
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v4/REVIEW.md",
+      "nativeSha256": "e6de5de149df5afd12b49b0270ad150f7d1a10abfb636bb52f0758bf8310dfa9",
+      "exportSha256": "e6de5de149df5afd12b49b0270ad150f7d1a10abfb636bb52f0758bf8310dfa9",
+      "status": "exact",
+      "bytes": 1239
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v4/audit/ux/decoded-summary.md",
+      "nativeSha256": "1e6d4cd4289b10eba7a026a9c516e52d131c32f3ee7e8e29b10fa1badf111cbc",
+      "exportSha256": "1e6d4cd4289b10eba7a026a9c516e52d131c32f3ee7e8e29b10fa1badf111cbc",
+      "status": "exact",
+      "bytes": 2952
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v4/blind_review.py",
+      "nativeSha256": "bba7761a9ed1e838436ba3185ea906afad293acb80403a9638902e24856c466f",
+      "exportSha256": "bba7761a9ed1e838436ba3185ea906afad293acb80403a9638902e24856c466f",
+      "status": "exact",
+      "bytes": 2372
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v4/freeze_holdout.py",
+      "nativeSha256": "5495eaa39bb0c9bdad5c3a4d1b2d60f0f5fceab9c3321eb21e64a75651d051c1",
+      "exportSha256": "5495eaa39bb0c9bdad5c3a4d1b2d60f0f5fceab9c3321eb21e64a75651d051c1",
+      "status": "exact",
+      "bytes": 2465
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v4/v4.py",
+      "nativeSha256": "4f40c65ce094bbc3fc84c13265acb0161e165805bfe77b569f69314dc6c98463",
+      "exportSha256": "4f40c65ce094bbc3fc84c13265acb0161e165805bfe77b569f69314dc6c98463",
+      "status": "exact",
+      "bytes": 11878
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v5/README.md",
+      "nativeSha256": "ba6007aa85c138c61546b5efda0b316e81939f2e8764762415b97453dc2ee763",
+      "exportSha256": "ba6007aa85c138c61546b5efda0b316e81939f2e8764762415b97453dc2ee763",
+      "status": "exact",
+      "bytes": 5291
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v5/audit/ux/decoded-summary.md",
+      "nativeSha256": "864030101c85977febe0b6231cefd6cce511305ab16420e34de215b7faf3a754",
+      "exportSha256": "864030101c85977febe0b6231cefd6cce511305ab16420e34de215b7faf3a754",
+      "status": "exact",
+      "bytes": 2034
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v5/blind_review.py",
+      "nativeSha256": "3e22cc73618842f19ba034d8c721738c1116816ee8df19cab70d40c70a022eb7",
+      "exportSha256": "3e22cc73618842f19ba034d8c721738c1116816ee8df19cab70d40c70a022eb7",
+      "status": "exact",
+      "bytes": 2013
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v5/freeze_holdout.py",
+      "nativeSha256": "27e29ded793adcd4815745fd634f738918c1d30c13c4e4b268ce6b94838e6fd6",
+      "exportSha256": "27e29ded793adcd4815745fd634f738918c1d30c13c4e4b268ce6b94838e6fd6",
+      "status": "exact",
+      "bytes": 2715
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v5/guard_tests.py",
+      "nativeSha256": "43d0e87ff1b5cab80f1067d6527bdbe532b1e8622ebfe01ea014f74839623492",
+      "exportSha256": "43d0e87ff1b5cab80f1067d6527bdbe532b1e8622ebfe01ea014f74839623492",
+      "status": "exact",
+      "bytes": 3775
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v5/v5.py",
+      "nativeSha256": "6f701426ccd0db5488cd8528c6ac2fad0b6acddaa9f0691989418fc2ea6d0443",
+      "exportSha256": "6f701426ccd0db5488cd8528c6ac2fad0b6acddaa9f0691989418fc2ea6d0443",
+      "status": "exact",
+      "bytes": 12483
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v6/README.md",
+      "nativeSha256": "7338a5203638df4c17553e4809cb7a3e09d83dc5323cbcca9b39ad5bdbf394f5",
+      "exportSha256": "7338a5203638df4c17553e4809cb7a3e09d83dc5323cbcca9b39ad5bdbf394f5",
+      "status": "exact",
+      "bytes": 4000
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v6/audit/ux/decoded-summary.md",
+      "nativeSha256": "824b1f056fd93b6a0047f04532385fdc24c17017069bd9bf784e41a1fc5163b3",
+      "exportSha256": "824b1f056fd93b6a0047f04532385fdc24c17017069bd9bf784e41a1fc5163b3",
+      "status": "exact",
+      "bytes": 3242
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v6/blind_review.py",
+      "nativeSha256": "50a9f95d6eba5d1113dacd8fcf50d33c0d9f5c2e91d9ba9c31d84d8e8a364771",
+      "exportSha256": "50a9f95d6eba5d1113dacd8fcf50d33c0d9f5c2e91d9ba9c31d84d8e8a364771",
+      "status": "exact",
+      "bytes": 2138
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v6/freeze_holdout.py",
+      "nativeSha256": "d181efce39dcd645ccea2c254602ebb5f0bdec3ce233c4078bd1158c8abfada9",
+      "exportSha256": "d181efce39dcd645ccea2c254602ebb5f0bdec3ce233c4078bd1158c8abfada9",
+      "status": "exact",
+      "bytes": 2919
+    },
+    {
+      "path": "research/roadmap-similarity-pilot-v6/v6.py",
+      "nativeSha256": "0291c69731b6c69092ac15eb3444673fdd77559d292f38b139792f0bb1fca9ae",
+      "exportSha256": "0291c69731b6c69092ac15eb3444673fdd77559d292f38b139792f0bb1fca9ae",
+      "status": "exact",
+      "bytes": 9826
+    },
+    {
+      "path": "research/roadmap-similarity-pilot/README.md",
+      "nativeSha256": "60c37431134d5dc7a83b9e3feed511e47146fc2f231dd97249ad370a3c9478f4",
+      "exportSha256": "60c37431134d5dc7a83b9e3feed511e47146fc2f231dd97249ad370a3c9478f4",
+      "status": "exact",
+      "bytes": 9751
+    },
+    {
+      "path": "research/roadmap-similarity-pilot/audit/ux-blind-review.md",
+      "nativeSha256": "68fd8f9f9683d0aa59e5ad00bdb2b8e61faf4a6e96320c7eeff9eb599969b86c",
+      "exportSha256": "68fd8f9f9683d0aa59e5ad00bdb2b8e61faf4a6e96320c7eeff9eb599969b86c",
+      "status": "exact",
+      "bytes": 6098
+    },
+    {
+      "path": "research/roadmap-similarity-pilot/pilot.py",
+      "nativeSha256": "24bc266e4af25f3b985b107a2a1c86e54114389a9527427b284ea7ab9a3870f5",
+      "exportSha256": "24bc266e4af25f3b985b107a2a1c86e54114389a9527427b284ea7ab9a3870f5",
+      "status": "exact",
+      "bytes": 9874
+    },
+    {
+      "path": "research/roadmap-similarity-pilot/review.py",
+      "nativeSha256": "31a6014b0c154de425ef73afd899dce1e809ada8880493af9370b0cf3ac00463",
+      "exportSha256": "31a6014b0c154de425ef73afd899dce1e809ada8880493af9370b0cf3ac00463",
+      "status": "exact",
+      "bytes": 2485
+    },
+    {
+      "path": "research/roadmap-style-pilot/README.md",
+      "nativeSha256": "98105f01bcb6482cfe3dc179740949f6cc9bbe923ab71852e9a0783d266d9bd4",
+      "exportSha256": "98105f01bcb6482cfe3dc179740949f6cc9bbe923ab71852e9a0783d266d9bd4",
+      "status": "exact",
+      "bytes": 3898
+    },
+    {
+      "path": "research/roadmap-style-pilot/REVIEW.md",
+      "nativeSha256": "a17fa36b3d40837e8382175a0c40a5f22b50228416a7b161d32a99d5153a6a52",
+      "exportSha256": "a17fa36b3d40837e8382175a0c40a5f22b50228416a7b161d32a99d5153a6a52",
+      "status": "exact",
+      "bytes": 1469
+    },
+    {
+      "path": "research/roadmap-style-pilot/pilot.py",
+      "nativeSha256": "f613484c7286989354d544161f8dfddcade6deb2e87ce65f356695014ca0a294",
+      "exportSha256": "f613484c7286989354d544161f8dfddcade6deb2e87ce65f356695014ca0a294",
+      "status": "exact",
+      "bytes": 8239
+    },
+    {
+      "path": "research/roadmap-style-pilot/v2/README.md",
+      "nativeSha256": "a8c0b1f92649c821e69b7fdceec6efcdee3c4089c695112db17d0de5cb872aa9",
+      "exportSha256": "a8c0b1f92649c821e69b7fdceec6efcdee3c4089c695112db17d0de5cb872aa9",
+      "status": "exact",
+      "bytes": 2877
+    },
+    {
+      "path": "research/roadmap-style-pilot/v2/REVIEW.md",
+      "nativeSha256": "a17fa36b3d40837e8382175a0c40a5f22b50228416a7b161d32a99d5153a6a52",
+      "exportSha256": "a17fa36b3d40837e8382175a0c40a5f22b50228416a7b161d32a99d5153a6a52",
+      "status": "exact",
+      "bytes": 1469
+    },
+    {
+      "path": "research/roadmap-style-pilot/v2/pilot.py",
+      "nativeSha256": "3b7497d05a52522a54cd411598e4fb73add2001b1caa20d73e86baf5a9339bf0",
+      "exportSha256": "3b7497d05a52522a54cd411598e4fb73add2001b1caa20d73e86baf5a9339bf0",
+      "status": "exact",
+      "bytes": 9895
+    },
+    {
+      "path": "research/roadmap-style-pilot/v3/REVIEW.md",
+      "nativeSha256": "4858782c0a15c15e9ea67893566a023523ab8f56c2be678c39d69cb54f4cab90",
+      "exportSha256": "4858782c0a15c15e9ea67893566a023523ab8f56c2be678c39d69cb54f4cab90",
+      "status": "exact",
+      "bytes": 1929
+    },
+    {
+      "path": "research/roadmap-style-pilot/v3/evaluate.py",
+      "nativeSha256": "41ba225fb384b5bec59fd9f503363dd0f9a2d8dd0ebdecdab6d5398ee60ad34f",
+      "exportSha256": "41ba225fb384b5bec59fd9f503363dd0f9a2d8dd0ebdecdab6d5398ee60ad34f",
+      "status": "exact",
+      "bytes": 7737
+    },
+    {
+      "path": "research/roadmap-style-pilot/v3/freeze.py",
+      "nativeSha256": "82ede79a6a028bda6acdb3933d3cc24a7a63a9edc1f863324ebdc5a6b86cbe3f",
+      "exportSha256": "82ede79a6a028bda6acdb3933d3cc24a7a63a9edc1f863324ebdc5a6b86cbe3f",
+      "status": "exact",
+      "bytes": 5362
+    },
+    {
+      "path": "research/roadmap-style-pilot/v3/rules.py",
+      "nativeSha256": "9f791a63c2e10052232f13e44900b36614ddcfd61f181acbcd22320e0d3c2ae8",
+      "exportSha256": "9f791a63c2e10052232f13e44900b36614ddcfd61f181acbcd22320e0d3c2ae8",
+      "status": "exact",
+      "bytes": 12706
+    },
+    {
+      "path": "research/roadmap-style-pilot/v3/test_rules.py",
+      "nativeSha256": "51d95791619e1e2e07f6d6bb79876be3a5fb7f9fb1b0aafb645c8bc84f499e07",
+      "exportSha256": "51d95791619e1e2e07f6d6bb79876be3a5fb7f9fb1b0aafb645c8bc84f499e07",
+      "status": "exact",
+      "bytes": 4935
+    },
+    {
+      "path": "research/roadmap-style-pilot/v4/README.md",
+      "nativeSha256": "6ecac859a327f57c2f0d65f28e700895083f7aab712c86b9b026a246f3f05909",
+      "exportSha256": "6ecac859a327f57c2f0d65f28e700895083f7aab712c86b9b026a246f3f05909",
+      "status": "exact",
+      "bytes": 4372
+    },
+    {
+      "path": "research/roadmap-style-pilot/v4/REVIEW.md",
+      "nativeSha256": "09e55dc5e5d82bdaaff6abdd6b570ce7d706687406bb250b212c1ea012a048d9",
+      "exportSha256": "09e55dc5e5d82bdaaff6abdd6b570ce7d706687406bb250b212c1ea012a048d9",
+      "status": "exact",
+      "bytes": 1904
+    },
+    {
+      "path": "research/roadmap-style-pilot/v4/evaluate.py",
+      "nativeSha256": "05750fd87af341f16e77587f3a5063e133e1530aebb9db9cd8eee859959596f0",
+      "exportSha256": "05750fd87af341f16e77587f3a5063e133e1530aebb9db9cd8eee859959596f0",
+      "status": "exact",
+      "bytes": 7995
+    },
+    {
+      "path": "research/roadmap-style-pilot/v4/freeze.py",
+      "nativeSha256": "7a276812da89061c6d9094a5a23b12234a912e7e8e541f74c94df762b718d83e",
+      "exportSha256": "7a276812da89061c6d9094a5a23b12234a912e7e8e541f74c94df762b718d83e",
+      "status": "exact",
+      "bytes": 5395
+    },
+    {
+      "path": "research/roadmap-style-pilot/v4/rules.py",
+      "nativeSha256": "6209871970786e4fac4e303784509e327dea7bc0016ea42c06c6f23c14972aaf",
+      "exportSha256": "6209871970786e4fac4e303784509e327dea7bc0016ea42c06c6f23c14972aaf",
+      "status": "exact",
+      "bytes": 4083
+    },
+    {
+      "path": "research/roadmap-style-pilot/v4/summarize-review.py",
+      "nativeSha256": "b9c5daaad579dfe65a7b852076cad8e1ef68c7966943570719d71687a6833ce5",
+      "exportSha256": "b9c5daaad579dfe65a7b852076cad8e1ef68c7966943570719d71687a6833ce5",
+      "status": "exact",
+      "bytes": 1610
+    },
+    {
+      "path": "research/roadmap-style-pilot/v4/test_rules.py",
+      "nativeSha256": "0a00f5a3e5eb1475bde525c1cb98ba44abcee9dce963dd1feb33fbbaa31fbddd",
+      "exportSha256": "0a00f5a3e5eb1475bde525c1cb98ba44abcee9dce963dd1feb33fbbaa31fbddd",
+      "status": "exact",
+      "bytes": 1807
+    },
+    {
+      "path": "research/roadmap-style-pilot/v5/README.md",
+      "nativeSha256": "7c870cef948a7ebbaf496ed7b1e73e00f78f42a45cf1741a4b6847d1a34d9c12",
+      "exportSha256": "7c870cef948a7ebbaf496ed7b1e73e00f78f42a45cf1741a4b6847d1a34d9c12",
+      "status": "exact",
+      "bytes": 4921
+    },
+    {
+      "path": "research/roadmap-style-pilot/v5/REVIEW.md",
+      "nativeSha256": "1a67f2f83e32512b273b213b9581072d57f020c687764a1f6dda2f006a1adbfc",
+      "exportSha256": "1a67f2f83e32512b273b213b9581072d57f020c687764a1f6dda2f006a1adbfc",
+      "status": "exact",
+      "bytes": 1903
+    },
+    {
+      "path": "research/roadmap-style-pilot/v5/evaluate.py",
+      "nativeSha256": "1cbef2b0d9262425db708e0a56a7ed3ec86f3626123b7ce26311cbff7ac928cf",
+      "exportSha256": "1cbef2b0d9262425db708e0a56a7ed3ec86f3626123b7ce26311cbff7ac928cf",
+      "status": "exact",
+      "bytes": 8028
+    },
+    {
+      "path": "research/roadmap-style-pilot/v5/freeze.py",
+      "nativeSha256": "d215a884d0278847c3b61d0416182ab2dba61fb34a57932cc37cd96744f979c7",
+      "exportSha256": "d215a884d0278847c3b61d0416182ab2dba61fb34a57932cc37cd96744f979c7",
+      "status": "exact",
+      "bytes": 5428
+    },
+    {
+      "path": "research/roadmap-style-pilot/v5/rules.py",
+      "nativeSha256": "3b96bdacf5d1e5bba7cd607b6a1a4a8c62d71e3fa7cedf27d0ae85320faca076",
+      "exportSha256": "3b96bdacf5d1e5bba7cd607b6a1a4a8c62d71e3fa7cedf27d0ae85320faca076",
+      "status": "exact",
+      "bytes": 4846
+    },
+    {
+      "path": "research/roadmap-style-pilot/v5/summarize-review.py",
+      "nativeSha256": "d5935961d8f01279151c0b6fa5b29d10d3b792a4e9b0dfa8d42d213c8ec08d6b",
+      "exportSha256": "d5935961d8f01279151c0b6fa5b29d10d3b792a4e9b0dfa8d42d213c8ec08d6b",
+      "status": "exact",
+      "bytes": 1610
+    },
+    {
+      "path": "research/roadmap-style-pilot/v5/test_rules.py",
+      "nativeSha256": "cfa170ea1bc8dbd041198e0dcc8820bc86a94ac1c2fe50129c36b487a535ded2",
+      "exportSha256": "cfa170ea1bc8dbd041198e0dcc8820bc86a94ac1c2fe50129c36b487a535ded2",
+      "status": "exact",
+      "bytes": 1604
+    },
+    {
+      "path": "research/roadmap-title-pilot-v2/README.md",
+      "nativeSha256": "02ccb4652ebdb5b398805675ebef623cc2d7e953c6327d3d09c582b75a09b514",
+      "exportSha256": "02ccb4652ebdb5b398805675ebef623cc2d7e953c6327d3d09c582b75a09b514",
+      "status": "exact",
+      "bytes": 9019
+    },
+    {
+      "path": "research/roadmap-title-pilot-v2/audit/README.md",
+      "nativeSha256": "2a39680cc5af6a397ec9657ab2d996aedaf93ef2f5e70bb2401141d11202c627",
+      "exportSha256": "2a39680cc5af6a397ec9657ab2d996aedaf93ef2f5e70bb2401141d11202c627",
+      "status": "exact",
+      "bytes": 4990
+    },
+    {
+      "path": "research/roadmap-title-pilot-v2/audit/independent_audit.py",
+      "nativeSha256": "49b4b37c7af4d95b43a55ba6acd52ece75de6e94248e530b45fbff3503abf6dc",
+      "exportSha256": "49b4b37c7af4d95b43a55ba6acd52ece75de6e94248e530b45fbff3503abf6dc",
+      "status": "exact",
+      "bytes": 14796
+    },
+    {
+      "path": "research/roadmap-title-pilot-v2/baseline_rules.py",
+      "nativeSha256": "62ac7078d1a0bddf34d706d7a5e9c29ec351a3930126d68464c6d33012ad9986",
+      "exportSha256": "62ac7078d1a0bddf34d706d7a5e9c29ec351a3930126d68464c6d33012ad9986",
+      "status": "exact",
+      "bytes": 21136
+    },
+    {
+      "path": "research/roadmap-title-pilot-v2/candidate_titles_v2.py",
+      "nativeSha256": "616a811d128030fb3a168920c971042debe29969804641f9cfdbdc8b575e9b78",
+      "exportSha256": "616a811d128030fb3a168920c971042debe29969804641f9cfdbdc8b575e9b78",
+      "status": "exact",
+      "bytes": 26852
+    },
+    {
+      "path": "research/roadmap-title-pilot-v2/evaluate_holdout.py",
+      "nativeSha256": "9c1136a1e96187c89b7de758e869189315ea494b7cc462e8529ad1b547f23a13",
+      "exportSha256": "9c1136a1e96187c89b7de758e869189315ea494b7cc462e8529ad1b547f23a13",
+      "status": "exact",
+      "bytes": 7417
+    },
+    {
+      "path": "research/roadmap-title-pilot-v2/freeze_holdout.py",
+      "nativeSha256": "6177959fd6537d59e63b51cc0738c0024f7e1f053e6ec7e52aab19196e5ba856",
+      "exportSha256": "6177959fd6537d59e63b51cc0738c0024f7e1f053e6ec7e52aab19196e5ba856",
+      "status": "exact",
+      "bytes": 6403
+    },
+    {
+      "path": "research/roadmap-title-pilot-v2/test_v2.py",
+      "nativeSha256": "d7480ae1f7c24842236e6d318d839d84c03c48bd739280e771fcec5154f88cb4",
+      "exportSha256": "d7480ae1f7c24842236e6d318d839d84c03c48bd739280e771fcec5154f88cb4",
+      "status": "exact",
+      "bytes": 5552
+    },
+    {
+      "path": "research/roadmap-title-pilot-v3/README.md",
+      "nativeSha256": "04cab48a802d1cabbf106f13b919d3ba3bb10e757882fdfa7448392d43e7682d",
+      "exportSha256": "04cab48a802d1cabbf106f13b919d3ba3bb10e757882fdfa7448392d43e7682d",
+      "status": "exact",
+      "bytes": 4462
+    },
+    {
+      "path": "research/roadmap-title-pilot-v3/audit/ux/independent-review.md",
+      "nativeSha256": "7f16a715f16162c0ed839ec537b5c17e8b71c6119803bbc5e49eba9c29381728",
+      "exportSha256": "7f16a715f16162c0ed839ec537b5c17e8b71c6119803bbc5e49eba9c29381728",
+      "status": "exact",
+      "bytes": 8807
+    },
+    {
+      "path": "research/roadmap-title-pilot-v3/candidate_v3.py",
+      "nativeSha256": "feae0ff1a1fc8774a5cf356bab0a763f199f116dd12bbbad1df5b43083143a03",
+      "exportSha256": "feae0ff1a1fc8774a5cf356bab0a763f199f116dd12bbbad1df5b43083143a03",
+      "status": "exact",
+      "bytes": 9640
+    },
+    {
+      "path": "research/roadmap-title-pilot-v3/evaluate.py",
+      "nativeSha256": "5071caf793b7b6f8f1ba48cdc8a54693811096d6df991b083e740502f5b9228d",
+      "exportSha256": "5071caf793b7b6f8f1ba48cdc8a54693811096d6df991b083e740502f5b9228d",
+      "status": "exact",
+      "bytes": 3393
+    },
+    {
+      "path": "research/roadmap-title-pilot-v3/freeze_holdout.py",
+      "nativeSha256": "b3e7ff21f823bc3b6a31738d52ec5f48310862a953221982527960d9db2887ce",
+      "exportSha256": "b3e7ff21f823bc3b6a31738d52ec5f48310862a953221982527960d9db2887ce",
+      "status": "exact",
+      "bytes": 3179
+    },
+    {
+      "path": "research/roadmap-title-pilot-v3/test_v3.py",
+      "nativeSha256": "12b1ce300b7a0a6262eb42ff7e0852712ee21b5ceb9de01e47d7e8b0bec19242",
+      "exportSha256": "12b1ce300b7a0a6262eb42ff7e0852712ee21b5ceb9de01e47d7e8b0bec19242",
+      "status": "exact",
+      "bytes": 2485
+    },
+    {
+      "path": "research/roadmap-title-pilot-v4/INTEGRATION-DESIGN.md",
+      "nativeSha256": "7fa174ee264d38d74335b2ea0ea85eb1d158b6cd6a8bac5e3f585707cac0fc67",
+      "exportSha256": "7fa174ee264d38d74335b2ea0ea85eb1d158b6cd6a8bac5e3f585707cac0fc67",
+      "status": "exact",
+      "bytes": 12185
+    },
+    {
+      "path": "research/roadmap-title-pilot-v4/README.md",
+      "nativeSha256": "0772204c647525df09f9ee57834075539dedbb731711ce121b1014f8f6e18843",
+      "exportSha256": "0772204c647525df09f9ee57834075539dedbb731711ce121b1014f8f6e18843",
+      "status": "exact",
+      "bytes": 6282
+    },
+    {
+      "path": "research/roadmap-title-pilot-v4/candidate_v4.py",
+      "nativeSha256": "11e7881bef4c638ebf8d6324c871ab3dce5bc91aff44bbcbfd9382642e611c31",
+      "exportSha256": "11e7881bef4c638ebf8d6324c871ab3dce5bc91aff44bbcbfd9382642e611c31",
+      "status": "exact",
+      "bytes": 8754
+    },
+    {
+      "path": "research/roadmap-title-pilot-v4/emit_reviewed_overlay.py",
+      "nativeSha256": "8ce020334df5692b0e34c278dd2371684134eaea520cd17003baa106c3929da2",
+      "exportSha256": "8ce020334df5692b0e34c278dd2371684134eaea520cd17003baa106c3929da2",
+      "status": "exact",
+      "bytes": 5641
+    },
+    {
+      "path": "research/roadmap-title-pilot-v4/evaluate.py",
+      "nativeSha256": "536d66c39256296c9f45ff53ecaa0e78023240b873257cf478acfdbc1cb01118",
+      "exportSha256": "536d66c39256296c9f45ff53ecaa0e78023240b873257cf478acfdbc1cb01118",
+      "status": "exact",
+      "bytes": 4234
+    },
+    {
+      "path": "research/roadmap-title-pilot-v4/freeze_holdout.py",
+      "nativeSha256": "c1e8f6dbeb9b6c7fcd9ca0cda582e1533867828404523c4f5d638972e339af7f",
+      "exportSha256": "c1e8f6dbeb9b6c7fcd9ca0cda582e1533867828404523c4f5d638972e339af7f",
+      "status": "exact",
+      "bytes": 3630
+    },
+    {
+      "path": "research/roadmap-title-pilot-v4/independent-audit/README.md",
+      "nativeSha256": "9d34acf94350adcf95b43b1a5936183b0f112e6e9621bc146121472261f99e1d",
+      "exportSha256": "9d34acf94350adcf95b43b1a5936183b0f112e6e9621bc146121472261f99e1d",
+      "status": "exact",
+      "bytes": 3112
+    },
+    {
+      "path": "research/roadmap-title-pilot-v4/independent-audit/judge.py",
+      "nativeSha256": "4d47e9268bb64d201b2e36635d2ff3acdfab8ba6d17d3d33f6d6a481dab1709a",
+      "exportSha256": "4d47e9268bb64d201b2e36635d2ff3acdfab8ba6d17d3d33f6d6a481dab1709a",
+      "status": "exact",
+      "bytes": 12374
+    },
+    {
+      "path": "research/roadmap-title-pilot-v4/test_v4.py",
+      "nativeSha256": "4ba77e83e8f4afac040b64bb7728423da0a6c4d6cec4029b5d493553795d9757",
+      "exportSha256": "4ba77e83e8f4afac040b64bb7728423da0a6c4d6cec4029b5d493553795d9757",
+      "status": "exact",
+      "bytes": 2669
+    },
+    {
+      "path": "research/roadmap-title-pilot-v5/FULL-CATALOG-GENERATOR-PLAN.md",
+      "nativeSha256": "b666d34f6b09936a86ab2e02343ad684fe35bf04d93ad244396a98b99edacacc",
+      "exportSha256": "b666d34f6b09936a86ab2e02343ad684fe35bf04d93ad244396a98b99edacacc",
+      "status": "exact",
+      "bytes": 8287
+    },
+    {
+      "path": "research/roadmap-title-pilot-v5/README.md",
+      "nativeSha256": "409ef62bb502a0890ca9785763ae012f48352bb6888428b3d82fb9f54dff8a1b",
+      "exportSha256": "409ef62bb502a0890ca9785763ae012f48352bb6888428b3d82fb9f54dff8a1b",
+      "status": "exact",
+      "bytes": 3385
+    },
+    {
+      "path": "research/roadmap-title-pilot-v5/audit/INDEPENDENT-REVIEW.md",
+      "nativeSha256": "db160ee5177daa2305727565d0d952bfb1d0e4f8317c8338c6505e69f8708bef",
+      "exportSha256": "db160ee5177daa2305727565d0d952bfb1d0e4f8317c8338c6505e69f8708bef",
+      "status": "exact",
+      "bytes": 4239
+    },
+    {
+      "path": "research/roadmap-title-pilot-v5/audit/freeze_judgments.py",
+      "nativeSha256": "b631fa6c84b6aaebcac62203b70594e11605452fddd8134d0417bfb122d7ead9",
+      "exportSha256": "b631fa6c84b6aaebcac62203b70594e11605452fddd8134d0417bfb122d7ead9",
+      "status": "exact",
+      "bytes": 8418
+    },
+    {
+      "path": "research/roadmap-title-pilot-v5/estimate_full_catalog.py",
+      "nativeSha256": "e44111b4eaa4134c4fe21ea4734f38f0e42a89f8286d08ee93c81f1745e75161",
+      "exportSha256": "e44111b4eaa4134c4fe21ea4734f38f0e42a89f8286d08ee93c81f1745e75161",
+      "status": "exact",
+      "bytes": 2923
+    },
+    {
+      "path": "research/roadmap-title-pilot-v5/evaluate.py",
+      "nativeSha256": "8ad44f7392bc75c9d6e408442eec892e79748ffcf2bed80922a748f738b12664",
+      "exportSha256": "8ad44f7392bc75c9d6e408442eec892e79748ffcf2bed80922a748f738b12664",
+      "status": "exact",
+      "bytes": 4325
+    },
+    {
+      "path": "research/roadmap-title-pilot-v5/freeze_holdout.py",
+      "nativeSha256": "8d307091ac93a9de869819213871583f60bc29f629e0e6fecc457b77f3d43e9b",
+      "exportSha256": "8d307091ac93a9de869819213871583f60bc29f629e0e6fecc457b77f3d43e9b",
+      "status": "exact",
+      "bytes": 3659
+    },
+    {
+      "path": "research/roadmap-title-pilot-v6/README.md",
+      "nativeSha256": "bc0d9bd98876b6bf3ff6a2c7522e4762c8891f31d7ed34da4f96a4913d6bd0ef",
+      "exportSha256": "bc0d9bd98876b6bf3ff6a2c7522e4762c8891f31d7ed34da4f96a4913d6bd0ef",
+      "status": "exact",
+      "bytes": 4895
+    },
+    {
+      "path": "research/roadmap-title-pilot-v6/candidate_v6.py",
+      "nativeSha256": "c1320422eba79781acc03872ddc400387d397178e2c7d37285c97a15f63e7f9d",
+      "exportSha256": "c1320422eba79781acc03872ddc400387d397178e2c7d37285c97a15f63e7f9d",
+      "status": "exact",
+      "bytes": 5507
+    },
+    {
+      "path": "research/roadmap-title-pilot-v6/evaluate.py",
+      "nativeSha256": "a9adf6d75cef2204f6b62c1fe9affa98f457ad1aaf04c7ec35e36913c651b9e5",
+      "exportSha256": "a9adf6d75cef2204f6b62c1fe9affa98f457ad1aaf04c7ec35e36913c651b9e5",
+      "status": "exact",
+      "bytes": 4245
+    },
+    {
+      "path": "research/roadmap-title-pilot-v6/freeze_holdout.py",
+      "nativeSha256": "95e87f03b5119fefbfed4f160b0aae5f26043520167ae471f317169bf8fffcce",
+      "exportSha256": "95e87f03b5119fefbfed4f160b0aae5f26043520167ae471f317169bf8fffcce",
+      "status": "exact",
+      "bytes": 3686
+    },
+    {
+      "path": "research/roadmap-title-pilot-v6/test_v6.py",
+      "nativeSha256": "c689acf81055d6b14201c1957939278eca5e28c4c2fe380e9e9b0481a8a73d4e",
+      "exportSha256": "c689acf81055d6b14201c1957939278eca5e28c4c2fe380e9e9b0481a8a73d4e",
+      "status": "exact",
+      "bytes": 1757
+    },
+    {
+      "path": "research/roadmap-title-pilot/README.md",
+      "nativeSha256": "95f626f12c53348e6570da498dca031daf78a7c3df0e11b6c22efd9b514f4c34",
+      "exportSha256": "95f626f12c53348e6570da498dca031daf78a7c3df0e11b6c22efd9b514f4c34",
+      "status": "exact",
+      "bytes": 8822
+    },
+    {
+      "path": "research/roadmap-title-pilot/audit/INDEPENDENT-AUDIT.md",
+      "nativeSha256": "6faf7d44199ca5ffac8c9c0e6a8d8547b836ed3687ca0a0227561fb3edfb93a6",
+      "exportSha256": "6faf7d44199ca5ffac8c9c0e6a8d8547b836ed3687ca0a0227561fb3edfb93a6",
+      "status": "exact",
+      "bytes": 6545
+    },
+    {
+      "path": "research/roadmap-title-pilot/audit/verify_and_join.py",
+      "nativeSha256": "af816af7df23c4ad03405aca35312e3a7ede2305ff467c84e35b52c5fac76c1b",
+      "exportSha256": "af816af7df23c4ad03405aca35312e3a7ede2305ff467c84e35b52c5fac76c1b",
+      "status": "exact",
+      "bytes": 6293
+    },
+    {
+      "path": "research/roadmap-title-pilot/candidate_titles.py",
+      "nativeSha256": "62ac7078d1a0bddf34d706d7a5e9c29ec351a3930126d68464c6d33012ad9986",
+      "exportSha256": "62ac7078d1a0bddf34d706d7a5e9c29ec351a3930126d68464c6d33012ad9986",
+      "status": "exact",
+      "bytes": 21136
+    },
+    {
+      "path": "research/roadmap-title-pilot/prepare_independent_review.py",
+      "nativeSha256": "8a66c72843887a0e1d592ceb603462df8c5068c73c93bb1b13501af508e9dbea",
+      "exportSha256": "8a66c72843887a0e1d592ceb603462df8c5068c73c93bb1b13501af508e9dbea",
+      "status": "exact",
+      "bytes": 4703
+    },
+    {
+      "path": "research/roadmap-title-pilot/run_pilot.py",
+      "nativeSha256": "ce9a923f733cb4a0fa6c349991eacb8985ebafaece0caa055844936ec2820195",
+      "exportSha256": "ce9a923f733cb4a0fa6c349991eacb8985ebafaece0caa055844936ec2820195",
+      "status": "exact",
+      "bytes": 8025
+    },
+    {
+      "path": "research/roadmap-title-pilot/test_candidate_titles.py",
+      "nativeSha256": "e9f872b5b81248c21eb6a27d9385942b5599a21204297caa0a380a9ca82422af",
+      "exportSha256": "e9f872b5b81248c21eb6a27d9385942b5599a21204297caa0a380a9ca82422af",
+      "status": "exact",
+      "bytes": 3198
+    },
+    {
+      "path": "research/roadmap-title-v6-full/OVERLAY-HANDOFF.md",
+      "nativeSha256": "ee01806f2dcfdd77dd3bb9952b54273eda8a65902f56dba11a803ed5f5048cf9",
+      "exportSha256": "ee01806f2dcfdd77dd3bb9952b54273eda8a65902f56dba11a803ed5f5048cf9",
+      "status": "exact",
+      "bytes": 3157
+    },
+    {
+      "path": "research/roadmap-title-v6-full/generate.py",
+      "nativeSha256": "4ac652ae5c9e95d7fb7655111568593768afcc1af13cff814a2e2771e6eb35b8",
+      "exportSha256": "4ac652ae5c9e95d7fb7655111568593768afcc1af13cff814a2e2771e6eb35b8",
+      "status": "exact",
+      "bytes": 12277
+    },
+    {
+      "path": "research/roadmap-title-v6-full/independent-validation/audit_full.py",
+      "nativeSha256": "21fe76d0aa2b0a096b15dc6edeca7fed1c5afcd4ed0d5e5571e2d0d9e1fb4385",
+      "exportSha256": "21fe76d0aa2b0a096b15dc6edeca7fed1c5afcd4ed0d5e5571e2d0d9e1fb4385",
+      "status": "exact",
+      "bytes": 14480
+    },
+    {
+      "path": "research/roadmap-title-v6-full/withhold.py",
+      "nativeSha256": "8d6cad0cdd100551d8b6d0046c11e9d91a84552c1086aef0eb05db78c6a49558",
+      "exportSha256": "8d6cad0cdd100551d8b6d0046c11e9d91a84552c1086aef0eb05db78c6a49558",
+      "status": "exact",
+      "bytes": 5913
+    },
+    {
+      "path": "scripts/add-product-families.py",
+      "nativeSha256": "e836631bc8176ae9cbf156a25df19a3689b2b9296702931ed44047b44bd36e9e",
+      "exportSha256": "e836631bc8176ae9cbf156a25df19a3689b2b9296702931ed44047b44bd36e9e",
+      "status": "exact",
+      "bytes": 2007
+    },
+    {
+      "path": "scripts/agentic-tagger-catalog.mjs",
+      "nativeSha256": "2518b2a9f8c5629fb7bf7126a54b3104c42eb4c58713ff133eb60e9fd205668d",
+      "exportSha256": "2518b2a9f8c5629fb7bf7126a54b3104c42eb4c58713ff133eb60e9fd205668d",
+      "status": "exact",
+      "bytes": 6823
+    },
+    {
+      "path": "scripts/agentic-tagger-roles.mjs",
+      "nativeSha256": "9106627228eb278ab378714314428f4c7c3505c3d80ddf9bfd4469ac3697b549",
+      "exportSha256": "9106627228eb278ab378714314428f4c7c3505c3d80ddf9bfd4469ac3697b549",
+      "status": "exact",
+      "bytes": 2600
+    },
+    {
+      "path": "scripts/agentic-tagger.mjs",
+      "nativeSha256": "c778c6bca1dd58c5fa945b587ee04f9dd85ca0706b1e0a243f087763b30011ea",
+      "exportSha256": "c778c6bca1dd58c5fa945b587ee04f9dd85ca0706b1e0a243f087763b30011ea",
+      "status": "exact",
+      "bytes": 3708
+    },
+    {
+      "path": "scripts/apply-photo-index.py",
+      "nativeSha256": "dbbde3ba072874451e563841cb35f335456291c6221a2b2c71b0d14b1171c21b",
+      "exportSha256": "94fe54f1c5c0182e280b0aad3e900803a717536cdf1dc1900469f1b76e5569d4",
+      "status": "host parameterized",
+      "bytes": 4084
+    },
+    {
+      "path": "scripts/build-bitset-shop.mjs",
+      "nativeSha256": "8cf935b65f2a4411a9ca5a99af94e7a166e10d1a946ec3129cb70ad9caa34199",
+      "exportSha256": "8cf935b65f2a4411a9ca5a99af94e7a166e10d1a946ec3129cb70ad9caa34199",
+      "status": "exact",
+      "bytes": 5257
+    },
+    {
+      "path": "scripts/build-card-swatches.mjs",
+      "nativeSha256": "0490317d778571213cf006bdab61dc16880a09ba12333ae142f840a0c4b67e54",
+      "exportSha256": "0490317d778571213cf006bdab61dc16880a09ba12333ae142f840a0c4b67e54",
+      "status": "exact",
+      "bytes": 2296
+    },
+    {
+      "path": "scripts/build-home-family-cards.mjs",
+      "nativeSha256": "fb727419b8a6b5428fca0232085496e93f3fb7b13945660d57ea5c856bee2c55",
+      "exportSha256": "fb727419b8a6b5428fca0232085496e93f3fb7b13945660d57ea5c856bee2c55",
+      "status": "exact",
+      "bytes": 2984
+    },
+    {
+      "path": "scripts/build-query-types.mjs",
+      "nativeSha256": "d6ebd53e21b1bb480e11fcca3e96acf02b367b697b36837f7aaafd262ea69939",
+      "exportSha256": "d6ebd53e21b1bb480e11fcca3e96acf02b367b697b36837f7aaafd262ea69939",
+      "status": "exact",
+      "bytes": 1812
+    },
+    {
+      "path": "scripts/build-shop-worker.mjs",
+      "nativeSha256": "48ffad417286a92de1786b1e9805746902d06d1741c78cf2b23408ce14734a52",
+      "exportSha256": "48ffad417286a92de1786b1e9805746902d06d1741c78cf2b23408ce14734a52",
+      "status": "exact",
+      "bytes": 291
+    },
+    {
+      "path": "scripts/embed-untransferred-photo-packs.py",
+      "nativeSha256": "61926892389f2df55886bbef50df87a194c3a674921fe5ae0415276350b31a80",
+      "exportSha256": "d36c4f562706c31174f50d1cb068615aefbdc0fdbd8aae97128015efff05b113",
+      "status": "host parameterized",
+      "bytes": 3594
+    },
+    {
+      "path": "scripts/export-full-shop.py",
+      "nativeSha256": "96101a7d366f82c64c016076b1540593eab9c53d97688ac78468a81da4d4c197",
+      "exportSha256": "96101a7d366f82c64c016076b1540593eab9c53d97688ac78468a81da4d4c197",
+      "status": "exact",
+      "bytes": 3709
+    },
+    {
+      "path": "scripts/export-shop-catalog.py",
+      "nativeSha256": "01f40d7d71de669a6f3b929d20c42b4e76200e42c4776f06bd8d183dd31094ae",
+      "exportSha256": "01f40d7d71de669a6f3b929d20c42b4e76200e42c4776f06bd8d183dd31094ae",
+      "status": "exact",
+      "bytes": 3048
+    },
+    {
+      "path": "scripts/merge-photo-assortment.py",
+      "nativeSha256": "9fc6ba22a3f5d081e3aef2e98ed55f572c79900c758d59fc49e596ec12ab250f",
+      "exportSha256": "9fc6ba22a3f5d081e3aef2e98ed55f572c79900c758d59fc49e596ec12ab250f",
+      "status": "exact",
+      "bytes": 3163
+    },
+    {
+      "path": "scripts/normalize_display_names.py",
+      "nativeSha256": "5842c58d701fd93e19c43fb3e4853ef1de8f929979cdb45ddfc47cfe3a863a74",
+      "exportSha256": "5842c58d701fd93e19c43fb3e4853ef1de8f929979cdb45ddfc47cfe3a863a74",
+      "status": "exact",
+      "bytes": 1773
+    },
+    {
+      "path": "scripts/optimize-embedded-photo-packs.py",
+      "nativeSha256": "3a62438eb87ec5e5067f90fcd07d4894bdf8a8c7070f24e8cb1ac0351077d826",
+      "exportSha256": "e0b461dca962ad322b23734ddf7f7e0fe21f51f17045aa94f466c23509f08fef",
+      "status": "host parameterized",
+      "bytes": 4637
+    },
+    {
+      "path": "scripts/prepare-photo-packs.py",
+      "nativeSha256": "c30cfc3978af1c4e47d5480ba5d2cfbeb7ad10bbde23cc49b7a6875975a0cbe9",
+      "exportSha256": "c30cfc3978af1c4e47d5480ba5d2cfbeb7ad10bbde23cc49b7a6875975a0cbe9",
+      "status": "exact",
+      "bytes": 8439
+    },
+    {
+      "path": "scripts/recency_assortment.py",
+      "nativeSha256": "1886f2446e985efe0a53fe9b32f1f5a5c5b7d57c8c149dcc591583e9b1791c6d",
+      "exportSha256": "1886f2446e985efe0a53fe9b32f1f5a5c5b7d57c8c149dcc591583e9b1791c6d",
+      "status": "exact",
+      "bytes": 8173
+    },
+    {
+      "path": "scripts/sample-agentic-pilot.py",
+      "nativeSha256": "de9cd1fa19fff69544540c1f6ce485526fa85c3d676c832d4c7283a41cc66208",
+      "exportSha256": "de9cd1fa19fff69544540c1f6ce485526fa85c3d676c832d4c7283a41cc66208",
+      "status": "exact",
+      "bytes": 1203
+    },
+    {
+      "path": "scripts/upload-photo-packs.py",
+      "nativeSha256": "840c123e6471efb702ea629c9a4491f426acaaa1588661982b1a5d1ccfdf2334",
+      "exportSha256": "733ac8cf8bee8f6af2a857e6aea2803f72bebb70cfac65e3440ac3c1dc1adbfd",
+      "status": "host parameterized",
+      "bytes": 6516
+    },
+    {
+      "path": "scripts/vite/sites-vite-plugin.LICENSE",
+      "nativeSha256": "7de1e115d165f176e68f962acdb809b5ab8d8ae78d3981e0701392b2ac50c713",
+      "exportSha256": "7de1e115d165f176e68f962acdb809b5ab8d8ae78d3981e0701392b2ac50c713",
+      "status": "exact",
+      "bytes": 1063
+    },
+    {
+      "path": "scripts/vite/sites-vite-plugin.ts",
+      "nativeSha256": "07af20e7097d9ed1d76f7c446d02997550b8fc5ca89668b249e25eabd62c6834",
+      "exportSha256": "07af20e7097d9ed1d76f7c446d02997550b8fc5ca89668b249e25eabd62c6834",
+      "status": "exact",
+      "bytes": 7185
+    },
+    {
+      "path": "tests/agentic-pilot.test.mjs",
+      "nativeSha256": "fc74413dd0c1712ba4fb27c2196de854b0d7de12a44b6018e927140bdbf7b12d",
+      "exportSha256": "fc74413dd0c1712ba4fb27c2196de854b0d7de12a44b6018e927140bdbf7b12d",
+      "status": "exact",
+      "bytes": 1940
+    },
+    {
+      "path": "tests/agentic-study-5000.test.mjs",
+      "nativeSha256": "942ef53f13fdd170f2e6946a49369ec38c6d9e7a58b3f6632849e806551d7de5",
+      "exportSha256": "942ef53f13fdd170f2e6946a49369ec38c6d9e7a58b3f6632849e806551d7de5",
+      "status": "exact",
+      "bytes": 1973
+    },
+    {
+      "path": "tests/agentic-tags.test.mjs",
+      "nativeSha256": "8dc796f399bb47c1007db90edfcdbd2ab6d7937c0824f5c7843cf11d9ef5ea2f",
+      "exportSha256": "8dc796f399bb47c1007db90edfcdbd2ab6d7937c0824f5c7843cf11d9ef5ea2f",
+      "status": "exact",
+      "bytes": 4262
+    },
+    {
+      "path": "tests/bitset-shop.test.mjs",
+      "nativeSha256": "c2ed0b38d4b82d5af65def4ac10adeb3cf92b208576d023e177aef237a89a054",
+      "exportSha256": "c2ed0b38d4b82d5af65def4ac10adeb3cf92b208576d023e177aef237a89a054",
+      "status": "exact",
+      "bytes": 7763
+    },
+    {
+      "path": "tests/department-menu-interaction.test.mjs",
+      "nativeSha256": "bfd46d2a6d4c38a2fd31f47ab794b78b84c9aa10325354a64e5ff67d5e16007c",
+      "exportSha256": "bfd46d2a6d4c38a2fd31f47ab794b78b84c9aa10325354a64e5ff67d5e16007c",
+      "status": "exact",
+      "bytes": 7985
+    },
+    {
+      "path": "tests/department-menu-ssr.test.mjs",
+      "nativeSha256": "324add2f6742afd272ebcbebe775ab7ca50d4c61fbc3994cc559f5894be37603",
+      "exportSha256": "324add2f6742afd272ebcbebe775ab7ca50d4c61fbc3994cc559f5894be37603",
+      "status": "exact",
+      "bytes": 3274
+    },
+    {
+      "path": "tests/department-navigation.test.mjs",
+      "nativeSha256": "3408d5f76f5dfa71f4e1011c9e3192d40bffce4069c860729cc95a657cfc262b",
+      "exportSha256": "3408d5f76f5dfa71f4e1011c9e3192d40bffce4069c860729cc95a657cfc262b",
+      "status": "exact",
+      "bytes": 6789
+    },
+    {
+      "path": "tests/hierarchy-tree.test.mjs",
+      "nativeSha256": "86b929eaa3e52b8a37b8422d976020c1396e7e2b09e40d918fb2468940a3c7f8",
+      "exportSha256": "86b929eaa3e52b8a37b8422d976020c1396e7e2b09e40d918fb2468940a3c7f8",
+      "status": "exact",
+      "bytes": 2288
+    },
+    {
+      "path": "tests/home-entrypoints.test.mjs",
+      "nativeSha256": "6b014bac22cfd06a7e8d0a31dbec602a491ee733077be4f8e3662e4f69f223b5",
+      "exportSha256": "6b014bac22cfd06a7e8d0a31dbec602a491ee733077be4f8e3662e4f69f223b5",
+      "status": "exact",
+      "bytes": 2596
+    },
+    {
+      "path": "tests/home-family-cards.test.mjs",
+      "nativeSha256": "6b5741342d0a0bcbb9208d7db8adb930d60e341cff87ea98b466c5e01467f155",
+      "exportSha256": "6b5741342d0a0bcbb9208d7db8adb930d60e341cff87ea98b466c5e01467f155",
+      "status": "exact",
+      "bytes": 5848
+    },
+    {
+      "path": "tests/local-r2.integration.mjs",
+      "nativeSha256": "102156aa50a4c5d9f323358967220b7254ce09afb142369559e23755ee018390",
+      "exportSha256": "102156aa50a4c5d9f323358967220b7254ce09afb142369559e23755ee018390",
+      "status": "exact",
+      "bytes": 1914
+    },
+    {
+      "path": "tests/mega-menu.test.mjs",
+      "nativeSha256": "c9942f296c29772cf2122493cdf0e8d80f1edf53ac5304e614c749ddd5715f06",
+      "exportSha256": "c9942f296c29772cf2122493cdf0e8d80f1edf53ac5304e614c749ddd5715f06",
+      "status": "exact",
+      "bytes": 7900
+    },
+    {
+      "path": "tests/pdp-model.test.mjs",
+      "nativeSha256": "5b61279711e9e595fa215c15eb20c92edafff3476229b7d33df5dff5e8b8725f",
+      "exportSha256": "5b61279711e9e595fa215c15eb20c92edafff3476229b7d33df5dff5e8b8725f",
+      "status": "exact",
+      "bytes": 3862
+    },
+    {
+      "path": "tests/photo-first-cards.test.mjs",
+      "nativeSha256": "43b7776f8e86de923ccc6c1eb76029f79719b4bbd8e908508637b7d817af7cc6",
+      "exportSha256": "43b7776f8e86de923ccc6c1eb76029f79719b4bbd8e908508637b7d817af7cc6",
+      "status": "exact",
+      "bytes": 4754
+    },
+    {
+      "path": "tests/photo-packs.test.mjs",
+      "nativeSha256": "0c39076ea3c85fe94398e3ae74626c855128790ba37ffb10df7aff0700bd2889",
+      "exportSha256": "0c39076ea3c85fe94398e3ae74626c855128790ba37ffb10df7aff0700bd2889",
+      "status": "exact",
+      "bytes": 5144
+    },
+    {
+      "path": "tests/product-families.test.mjs",
+      "nativeSha256": "48ae6b9a436f467f3cbadffde3cb0e4a53ee2291f3e39b82d547f75fc17e2fac",
+      "exportSha256": "48ae6b9a436f467f3cbadffde3cb0e4a53ee2291f3e39b82d547f75fc17e2fac",
+      "status": "exact",
+      "bytes": 4090
+    },
+    {
+      "path": "tests/query-interpretation.test.mjs",
+      "nativeSha256": "4ab625695282b5cc5b96fc6d3145bb96e57de80a243437236c1425dedea5c6cd",
+      "exportSha256": "4ab625695282b5cc5b96fc6d3145bb96e57de80a243437236c1425dedea5c6cd",
+      "status": "exact",
+      "bytes": 6920
+    },
+    {
+      "path": "tests/recency-assortment.test.mjs",
+      "nativeSha256": "d6b31725d3185c0931dc1be041a8b8ed933fb241c199fc5484b98a93fd60457b",
+      "exportSha256": "d6b31725d3185c0931dc1be041a8b8ed933fb241c199fc5484b98a93fd60457b",
+      "status": "exact",
+      "bytes": 3014
+    },
+    {
+      "path": "tests/rendered-html.test.mjs",
+      "nativeSha256": "6fb02a52e903f6a92c756b1528d18a8fa6513fb1c47ba134abdcbb6b5bfda2d8",
+      "exportSha256": "6fb02a52e903f6a92c756b1528d18a8fa6513fb1c47ba134abdcbb6b5bfda2d8",
+      "status": "exact",
+      "bytes": 5706
+    },
+    {
+      "path": "tests/search-interaction.test.mjs",
+      "nativeSha256": "67fb30569bf7f35a1a6d958825523a4fe2214573672e8b6c857324da5c618217",
+      "exportSha256": "67fb30569bf7f35a1a6d958825523a4fe2214573672e8b6c857324da5c618217",
+      "status": "exact",
+      "bytes": 3310
+    },
+    {
+      "path": "tests/shelf-model.test.mjs",
+      "nativeSha256": "b0e126421e766381779213bd682b10250b71fef52fc0d2d23fed7e55bc3f35fd",
+      "exportSha256": "b0e126421e766381779213bd682b10250b71fef52fc0d2d23fed7e55bc3f35fd",
+      "status": "exact",
+      "bytes": 6071
+    },
+    {
+      "path": "tests/shop-search.test.mjs",
+      "nativeSha256": "05d894f2ef9b47346e46f6f6341dfad5002bad2872ae000171ba933d85b45375",
+      "exportSha256": "05d894f2ef9b47346e46f6f6341dfad5002bad2872ae000171ba933d85b45375",
+      "status": "exact",
+      "bytes": 6011
+    },
+    {
+      "path": "tests/static-navigation.test.mjs",
+      "nativeSha256": "0a574139936f311b4d3f96f065f8f1550f5fe253cbfb1cd12a45980d60273c3d",
+      "exportSha256": "0a574139936f311b4d3f96f065f8f1550f5fe253cbfb1cd12a45980d60273c3d",
+      "status": "exact",
+      "bytes": 5311
+    },
+    {
+      "path": "tests/style-shelf.test.mjs",
+      "nativeSha256": "2eb0b7e33055f6607b98a8b446a5d01c33cf02a401ed0387e33785963e9a4879",
+      "exportSha256": "2eb0b7e33055f6607b98a8b446a5d01c33cf02a401ed0387e33785963e9a4879",
+      "status": "exact",
+      "bytes": 8390
+    },
+    {
+      "path": "tests/taxonomy-comparison.test.mjs",
+      "nativeSha256": "ef569afda4f68da3bd29a5d7dc90c92298dc5205292a5724aa7a62da30846be6",
+      "exportSha256": "ef569afda4f68da3bd29a5d7dc90c92298dc5205292a5724aa7a62da30846be6",
+      "status": "exact",
+      "bytes": 2963
+    },
+    {
+      "path": "tests/test_display_names.py",
+      "nativeSha256": "c7b199b29b1de140afb4986c6fea063fe55a85680d2a0c692007c6da1e4b01c3",
+      "exportSha256": "c7b199b29b1de140afb4986c6fea063fe55a85680d2a0c692007c6da1e4b01c3",
+      "status": "exact",
+      "bytes": 1343
+    },
+    {
+      "path": "tests/test_photo_packs.py",
+      "nativeSha256": "ef091f28008bcc38dffcee92f317e3f679c811667f0765f3af1e4cd260d20ac5",
+      "exportSha256": "ef091f28008bcc38dffcee92f317e3f679c811667f0765f3af1e4cd260d20ac5",
+      "status": "exact",
+      "bytes": 5614
+    },
+    {
+      "path": "tests/test_recency_assortment.py",
+      "nativeSha256": "3d991c54775b00de93ce106364c3039f77ce88bf075536264e79f60d35aefa66",
+      "exportSha256": "3d991c54775b00de93ce106364c3039f77ce88bf075536264e79f60d35aefa66",
+      "status": "exact",
+      "bytes": 4801
+    },
+    {
+      "path": "tests/title-overlay.test.mjs",
+      "nativeSha256": "3a2f4667cc1d2ba69b883baf95e00607ff0e7325f13069e03d35282251e0d84a",
+      "exportSha256": "3a2f4667cc1d2ba69b883baf95e00607ff0e7325f13069e03d35282251e0d84a",
+      "status": "exact",
+      "bytes": 9062
+    },
+    {
+      "path": "tsconfig.json",
+      "nativeSha256": "1cd78cc0ac145565de8949d2b4b19302cd7617182b0fbdd327d6c09cee76efce",
+      "exportSha256": "1cd78cc0ac145565de8949d2b4b19302cd7617182b0fbdd327d6c09cee76efce",
+      "status": "exact",
+      "bytes": 821
+    },
+    {
+      "path": "vite.config.ts",
+      "nativeSha256": "8361fd0051c4a2a49ff5588922b636b2c34027f49a1bd8525ed674b978811bdd",
+      "exportSha256": "8361fd0051c4a2a49ff5588922b636b2c34027f49a1bd8525ed674b978811bdd",
+      "status": "exact",
+      "bytes": 1704
+    },
+    {
+      "path": "worker/index.ts",
+      "nativeSha256": "1bcc2b481b4c3d714285e2f4ee99f37f7324dd5f4d043fede948f1bffba7e696",
+      "exportSha256": "1bcc2b481b4c3d714285e2f4ee99f37f7324dd5f4d043fede948f1bffba7e696",
+      "status": "exact",
+      "bytes": 1982
+    },
+    {
+      "path": "worker/photo-packs.ts",
+      "nativeSha256": "83d74e7cc493716c5caa5cf1598884d53b7d8c770122128b145e3e9dbd4d0d27",
+      "exportSha256": "83d74e7cc493716c5caa5cf1598884d53b7d8c770122128b145e3e9dbd4d0d27",
+      "status": "exact",
+      "bytes": 5727
+    }
+  ]
+}

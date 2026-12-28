@@ -1,0 +1,9 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {getExactStyle} from './lazy-style.mjs';
+const ids=['0000000001','0000000002','0000000003','0000000004','0000000005','0000000006'];
+const roots=['fresh_tops','fresh_tops','fresh_bottoms','fresh_shoes','fresh_jackets_coats','fresh_bottoms'];
+const articles=ids.map((id,i)=>({id,productCode:i<2?'family-a':'family-'+i,department:'Women',recentPurchaseCount:i===4?0:1,path:[roots[i]],image:'/photo/'+id+'.webp'}));
+const manifest={schemaVersion:1,module:'style-with',ranker:'v3',idOrderSHA256:'release',catalogArticles:6,shelfSize:64};
+const args=(i=0,scope='active',data={'historical:0':[2,3],'historical:1':[5],'archive:0':[4]},over={})=>({seed:articles[i],ordinal:i,scope,ids,manifest,catalogDigest:'release',rankerVersion:'v3',load:async name=>{assert.equal(name,'style-0.json.gz');return data},details:async ii=>ii.map(i=>articles[i]),...over});
+test('distinct exact color variant and scope shelves',async()=>{assert.deepEqual((await getExactStyle(args())).map(a=>a.id),[ids[2],ids[3]]);assert.deepEqual((await getExactStyle(args(1))).map(a=>a.id),[ids[5]]);assert.deepEqual((await getExactStyle(args(0,'archive'))).map(a=>a.id),[ids[4]])});
+test('missing and empty rows hide; unsupported scope hides',async()=>{for(const a of [args(0,'active',{}),args(0,'active',{'historical:0':[]}),args(0,'observed')])assert.deepEqual(await getExactStyle(a),[])});
+test('reject same family/root, repeated role, wrong scope and stale release',async()=>{for(const a of [args(0,'active',{'historical:0':[1]}),args(0,'active',{'historical:0':[2,5]}),args(0,'active',{'historical:0':[4]}),args(0,'active',{'historical:0':[2]},{catalogDigest:'new'}),args(0,'active',{'historical:0':[2]},{details:async()=>[articles[3]]})])assert.deepEqual(await getExactStyle(a),[])});

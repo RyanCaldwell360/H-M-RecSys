@@ -1,0 +1,35 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {gunzipSync} from 'node:zlib';
+import {createIndex,evaluate,blankFilters,familyKey} from '../app/shop/model.ts';
+import {createBitSearch} from '../app/shop/bitset-search.ts';
+const fixture=(id,props={})=>({id,productCode:'0000010',name:'Test style',description:'Fixture',type:'Trousers',colour:'Red',colourFamily:'Red',appearance:'Solid',department:'Women',path:['pants'],facets:[],facetReviewed:true,recentPurchaseCount:1,...props});
+const dims=[{id:'material',label:'Material',definition:'Fixture',applicability:'all',multiValued:false,values:[{id:'wool',label:'Wool',definition:'Fixture'},{id:'cotton',label:'Cotton',definition:'Fixture'}]}];
+const products=[fixture('0000000001',{facets:[{dimension:'material',value:'cotton',evidence:'cotton'}],image:'/foo.jpg'}),fixture('0000000002',{colour:'Blue',colourFamily:'Blue',facets:[{dimension:'material',value:'wool',evidence:'wool'}]}),fixture('0000000003',{productCode:'0000011',recentPurchaseCount:0}),fixture('0000000004',{productCode:'0000012',name:'Second unrelated style'})];
+const d={schemaVersion:1,scope:{products:4,catalogSize:4,reviewedFacets:4,categoryAssigned:4,photos:1},nodes:[{id:'pants',label:'Pants',parent:null,definition:'Fixture'}],dimensions:dims,products,assortment:{status:'complete'}};
+test('family model: deduplicates after exact variant matching, counts distinct products, does not combine evidence',()=>{
+ const idx=createIndex(d),all=evaluate(idx,blankFilters());
+ assert.equal(all.results.length,2);assert.equal(all.categoryTotal,2);assert.equal(all.facetCounts.colour.Red,2);assert.equal(all.facetCounts.colour.Blue,1);assert.equal(all.reviewed,2);
+ assert.equal(evaluate(idx,{...blankFilters(),assortment:'archive'}).results.length,3);
+ assert.equal(evaluate(idx,{...blankFilters(),values:{colour:['Red'],material:['wool']}}).results.length,0);
+ const exact=evaluate(idx,{...blankFilters(),values:{colour:['Blue'],material:['wool']}});
+ assert.equal(exact.results.length,1);assert.equal(exact.results[0].id,'0000000002');
+ const name=evaluate(idx,{...blankFilters(),sort:'name'}).results;assert.equal(name.find(p=>p.productCode==='0000010').id,'0000000001');
+ assert.notEqual(familyKey({id:'0000000001'}),familyKey({id:'0000000002'}));
+});
+const base=new URL('../public/data/shop-bits/',import.meta.url),load=async n=>{const raw=gunzipSync(await readFile(new URL(n+'.gz',base)));return raw.buffer.slice(raw.byteOffset,raw.byteOffset+raw.byteLength)};
+const engine=createBitSearch(load);
+test('canonical grouping: full and recent family counts, exact source colour selection and article identity',async()=>{
+ const m=await engine.meta();
+ assert.equal(m.productScope.archive,47224);assert.equal(m.productScope.active,15040);assert.equal(m.scope.products,105542);
+ const [r,archive]=await Promise.all([engine.search(''),engine.search('assortment=archive')]);assert.equal(r.total,15040);assert.equal(archive.total,47224);
+ assert.equal(new Set(r.results.map(p=>p.productCode)).size,r.results.length);
+ const family=await engine.search('q=0892823');assert.equal(family.total,1);assert.equal(family.results[0].productCode,'0892823');assert.equal(family.variantCounts[family.results[0].id],4);
+ const red=await engine.search('q=0892823&colour=Red');assert.equal(red.total,1);assert.equal(red.results[0].id,'0892823004');
+ const variants=await engine.variants(red.results[0].id,'q=0892823&colour=Red');
+ assert.deepEqual(variants.map(p=>p.id).sort(),['0892823001','0892823003','0892823004','0892823005']);
+ assert.equal(new Set(variants.map(p=>p.image)).size,4);assert.ok(variants.every(p=>p.image&&p.recentPurchaseCount>0));
+ const chosen=await engine.item('0892823001');assert.equal(chosen.id,'0892823001');assert.equal(chosen.productCode,'0892823');assert.notEqual(chosen.image,red.results[0].image);
+ const saved=await engine.search('assortment=archive',0,['0892823001','0892823004']);assert.equal(saved.total,1);assert.ok(['0892823001','0892823004'].includes(saved.results[0].id));
+});

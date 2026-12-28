@@ -39,3 +39,25 @@ yarn-error.log*
 /.wrangler/
 /outputs/
 /work/
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+/public/_hm/embedded/
+
+__pycache__/
+*.pyc
+
+# Private release-only generated assets and native hosting identity
+/.openai/hosting.json
+/app/data/*.json
+/worker/photo-packs.generated.json
+/public/data/
+/public/_hm/embedded/
+/research/**/*.json
+/research/**/*.jsonl
+/research/**/*.csv
+/research/**/*.tsv
+/research/**/*.log
+/research/**/*.sha256
+/research/**/*.txt
+*.zip
