@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {gzipSync} from 'node:zlib';
+import {readAsset,maybeGunzip} from '../app/shop/semantic-browser/worker-semantic.mjs';
+const input=Buffer.from('{"sample":"valid metadata"}');
+const stream=(bytes)=>new ReadableStream({start(c){for(let i=0;i<bytes.length;i++)c.enqueue(Uint8Array.of(bytes[i]));c.close()}});
+test('actual gzip, two header bytes split over chunks',async()=>assert.deepEqual(Buffer.from(await new Response(await maybeGunzip(stream(gzipSync(input)))).arrayBuffer()),input));
+test('transparently decoded transport',async()=>assert.deepEqual(Buffer.from(await readAsset(async()=>new Response(input),'vocabulary.json.gz',true)),input));
+test('gzip transport',async()=>assert.deepEqual(Buffer.from(await readAsset(async()=>new Response(gzipSync(input)),'vocabulary.json.gz',true)),input));
+test('malformed gzip fails closed',async()=>await assert.rejects(readAsset(async()=>new Response(Uint8Array.of(31,139,0)),'vocabulary.json.gz',true)));
+test('decoded cap still enforced',async()=>await assert.rejects(readAsset(async()=>new Response(gzipSync(Buffer.alloc(16*1024*1024+1))),'projection.bin.gz',true),/cap/));
+test('asset path and status rejected',async()=>{await assert.rejects(readAsset(async()=>new Response(null),'bad-path',true),/unexpected/);await assert.rejects(readAsset(async()=>new Response(null,{status:404}),'manifest.json',false),/unavailable/)});
