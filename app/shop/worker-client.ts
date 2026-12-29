@@ -5,7 +5,7 @@ export function openSearchWorker(){
  const local=()=>createBitSearch(staticLoad);
  let fallback:ReturnType<typeof local>|undefined;
  let w:Worker|null=null;
- try{w=new Worker('/data/shop-bits/worker.js?v=semantic-browser-bitset-v1',{type:'module'})}catch{fallback=local()}
+ try{w=new Worker('/data/shop-bits/worker.js?v=semantic-browser-sleeve-v1',{type:'module'})}catch{fallback=local()}
  let id=0,closed=false;const pending=new Map<number,Pending>();
  const complete=(id:number,result:any,error?:Error)=>{const p=pending.get(id);if(!p)return;pending.delete(id);p.cleanup();if(error)p.reject(error);else p.resolve(result)};
  const runLocal=async(key:number,p:Pending)=>{

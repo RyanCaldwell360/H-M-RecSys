@@ -1,3 +1,4 @@
+import {createVerifiedSleeveGuard} from './semantic-browser/verified-sleeves.mjs';
 import {tokens,createIndex,parseFilters,type Catalog,type Product,type CardSwatch} from './model.ts';
 import {shardKey} from './shard-key.ts';
 import type {DepartmentNavigation} from './navigation.ts';
@@ -31,6 +32,7 @@ export function createBitSearch(load:Load){
  const getMeta=()=>meta??=(json<Meta>('meta.json').catch(e=>{meta=undefined;throw e}));
  const getCore=()=>core??=(load('core.bin').then(b=>new Uint32Array(b)).catch(e=>{core=undefined;throw e}));
  const getIDs=()=>ids??=(json<string[]>('ids.json').catch(e=>{ids=undefined;throw e}));
+ const sleeveEligible=createVerifiedSleeveGuard(load,getIDs,'13384f689fe3354ece0f9c75555e25f70d6dca4a3695bd6773a5b1e732d70674');
  const getPhotos=()=>photos??=(json<Record<number,Product>>('photos.json').catch(e=>{photos=undefined;throw e}));
  const getGroups=(m:Meta)=>groups??=(m.groupSize===undefined?Promise.resolve(Uint32Array.from({length:m.N},(_,i)=>i)):load('groups.bin').then(b=>{const g=new Uint32Array(b);if(g.length!==m.N)throw Error('Product family index does not match catalog');return g}).catch(e=>{groups=undefined;throw e}));
  const getSwatches=(m:Meta)=>swatches??=(Promise.all([json<[string,string,string][]>('swatches.json'),load('swatches.bin')]).then(([dictionary,b])=>{const codes=new Uint16Array(b);if(codes.length!==m.N||codes.some(code=>code>=dictionary.length))throw Error('Card swatch index does not match catalog');return {dictionary,codes}}).catch(e=>{swatches=undefined;throw e}));
@@ -205,7 +207,7 @@ export function createBitSearch(load:Load){
   }
   return {results:products,variantCounts,cardOptions,total,categoryCounts,categoryTotal:familyCount(categoryPool),facetCounts,facetKnown,reviewed:familyCount(result,row(m.offsets.reviewed)),...(intent.mode!=='legacy'?{interpretation:intent}:{}),...(priority.length?{semanticExpanded:true}: {})};
  }
- return {meta:getMeta,search,seedRanks,item,variants,preview,navigation,suggest,semanticEligible};
+ return {meta:getMeta,search,seedRanks,item,variants,preview,navigation,suggest,semanticEligible,sleeveEligible};
 }
 export async function staticLoad(name:string):Promise<ArrayBuffer>{
  const res=await fetch('/data/shop-bits/'+name+'.gz',{credentials:'same-origin'});

@@ -5,10 +5,10 @@
 import type {DepartmentNavigation} from './navigation.ts';
 import {gunzipSync} from 'fflate';
 
-const FILE='department-navigation-e93613751912e866-251d87e0a196.json.gz';
+const FILE='department-navigation-e93613751912e866-d7fcbcf6079d.json.gz';
 const CATALOG='e93613751912e866570c2a0a527450f4a2f87ee440ae43e422567d79ed10eb76';
-const ENGINE='251d87e0a1967b6f0e4bb0326ecc022b5d180e7792f1c58e7096a36b572f0b14';
-const RAW_SHA='ff9c2e6ef73e8ff93564a1f2395064f042c2d2234f11b54f1c80a6291fbeec94';
+const ENGINE='d7fcbcf6079d531b064b9ae555509bb039f76540436343382efd4b86b210dff2';
+const RAW_SHA='32df1f309575d9a4b1955b038c3c0b0f2ac1484aaf5b347edeeccce20d09ff8c';
 const depts=['Women','Men','Divided','Kids','Baby','Sport'] as const;
 const scopes=['active','archive','pictured'] as const;
 type Scope=(typeof scopes)[number];

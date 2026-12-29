@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {gunzipSync} from 'node:zlib';
-const name='department-navigation-e93613751912e866-251d87e0a196.json.gz';
+const name='department-navigation-e93613751912e866-d7fcbcf6079d.json.gz';
 const compressed=fs.readFileSync(new URL('../public/data/shop-bits/'+name,import.meta.url));
 const raw=gunzipSync(compressed);
 let stamp=0;
@@ -45,10 +45,10 @@ test('release pin matches exact compressed source and engine file hashes; no cat
  const sha=b=>createHash('sha256').update(b).digest('hex');
  const data=JSON.parse(raw.toString('utf8'));
  for(const [file,hash] of Object.entries(data.sourceHashes))assert.equal(sha(fs.readFileSync(new URL('../public/data/shop-bits/'+file,import.meta.url))),hash,file);
- const pinnedEngine={"bitset-search.ts":"defe4b4a7b26ddcebf1d6a0650396794c6e9f1a81742507122704e1089a97c99","model.ts":"aad64cb00d56f08dd0f5dd707fb4153115ced25487401b5badb52b1824a2e0df","navigation.ts":"5c22f298fbbeb4702f9c52cd31848cccaa0dc3ad343aef61afc47b210723dd2d","navigation-config.ts":"2c33de91db2f83f626b69d2f28e17a6838f289844273bd050c42ca2f2616f7e9","query-intent.ts":"2dabb566da8514b68a343c4ef98f4f691bedc3899b6898576622e4330778910e","title-shards.ts":"6e6912cc5463685931ee4966e80ff1940b99ad18a3a31a6ed676cf2ba35f97cc","title-overlay-data.ts":"948c229fb3430055be89e2162f6264d5e2b369c23197709cd21af7726828faaf","shard-key.ts":"f4d499d50ca3aae0b02ceea9acdad4673cea1776adade22035cdeb85ddb2f986"};
+ const pinnedEngine={"bitset-search.ts":"fed855b9100b5dff3be5428e6e6274d28c0065ca0acc8943d93fe80f8f788040","model.ts":"aad64cb00d56f08dd0f5dd707fb4153115ced25487401b5badb52b1824a2e0df","navigation.ts":"5c22f298fbbeb4702f9c52cd31848cccaa0dc3ad343aef61afc47b210723dd2d","navigation-config.ts":"2c33de91db2f83f626b69d2f28e17a6838f289844273bd050c42ca2f2616f7e9","query-intent.ts":"2dabb566da8514b68a343c4ef98f4f691bedc3899b6898576622e4330778910e","title-shards.ts":"6e6912cc5463685931ee4966e80ff1940b99ad18a3a31a6ed676cf2ba35f97cc","title-overlay-data.ts":"948c229fb3430055be89e2162f6264d5e2b369c23197709cd21af7726828faaf","shard-key.ts":"f4d499d50ca3aae0b02ceea9acdad4673cea1776adade22035cdeb85ddb2f986"};
  for(const [file,hash] of Object.entries(pinnedEngine))assert.equal(sha(fs.readFileSync(new URL('../app/shop/'+file,import.meta.url))),hash,file);
- assert.equal(sha(raw),'ff9c2e6ef73e8ff93564a1f2395064f042c2d2234f11b54f1c80a6291fbeec94');
- assert.equal(sha(compressed),'f16f193d623831cbe763cedf2c9313ca2b3064d1ec0155f1c90f02094972536f');
+ assert.equal(sha(raw),'32df1f309575d9a4b1955b038c3c0b0f2ac1484aaf5b347edeeccce20d09ff8c');
+ assert.equal(sha(compressed),'c0d7f5e2b91d317a6ddc2d30940076fd3bfb2a3542f9f662d0747a9640ba7a01');
 });
 test('missing crypto digest support and oversized asset fail closed for fallback',async()=>{
  const descriptor=Object.getOwnPropertyDescriptor(globalThis,'crypto');
